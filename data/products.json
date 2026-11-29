@@ -45,7 +45,7 @@
       "lvl3": "Audio > Home Audio > Speakers > Floor Speakers"
     },
     "type": "So speakers",
-    "price": 378.47,
+    "price": 389.7,
     "price_range": "200 - 500",
     "image": "https://cdn-demo.algolia.com/bestbuy/9679052_sb.jpg",
     "url": "http://www.bestbuy.com/site/polk-audio-tsx-series-tri-6-1-2-floorstanding-loudspeaker-each-cherry/9679052.p?id=1219034548099&skuId=9679052",
@@ -53,8 +53,8 @@
     "popularity": 1746,
     "rating": 6,
     "objectID": "9679052",
-    "updatedAt": "2026-11-28T03:48:37.828Z",
-    "lastChangeId": "3be0b5783747",
+    "updatedAt": "2026-11-29T02:56:01.682Z",
+    "lastChangeId": "9e178f191737",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-10T04:01:10.640Z",
     "salesChangeId": "3bea2dca9ed1"
@@ -80,9 +80,9 @@
     "objectID": "4388600",
     "updatedAt": "2026-11-22T02:01:14.549Z",
     "lastChangeId": "54d0a8ffafdb",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-27T04:01:16.458Z",
-    "salesChangeId": "1c71e7d362d8"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-11-29T02:56:01.682Z",
+    "salesChangeId": "9e178f191737"
   },
   {
     "name": "Pioneer Elite - 5-1/4\" 3-Way Bookshelf Speakers (Pair) - Black Ash Vinyl",
@@ -167,9 +167,9 @@
     "objectID": "1565918",
     "updatedAt": "2026-11-22T02:01:14.549Z",
     "lastChangeId": "54d0a8ffafdb",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-11-28T03:48:37.828Z",
-    "salesChangeId": "3be0b5783747"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-11-29T02:56:01.682Z",
+    "salesChangeId": "9e178f191737"
   },
   {
     "name": "Metra - Dash Kit for Select 2001-2005 Lexus IS 300 - Black",
@@ -410,7 +410,7 @@
       "lvl2": "Computers & Tablets > E-Readers & Accessories > E-Readers"
     },
     "type": "E reader hardware",
-    "price": 122.04,
+    "price": 115.86,
     "price_range": "100 - 200",
     "image": "https://cdn-demo.algolia.com/bestbuy/9439005_sb.jpg",
     "url": "http://www.bestbuy.com/site/amazon-kindle-paperwhite-black/9439005.p?id=1219703845563&skuId=9439005&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -418,8 +418,8 @@
     "popularity": 9838,
     "rating": 6,
     "objectID": "9439005",
-    "updatedAt": "2026-11-05T02:09:57.347Z",
-    "lastChangeId": "088d9b412b17",
+    "updatedAt": "2026-11-29T02:56:01.682Z",
+    "lastChangeId": "9e178f191737",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-22T02:01:14.549Z",
     "salesChangeId": "54d0a8ffafdb"
@@ -478,9 +478,9 @@
     "objectID": "9105014",
     "updatedAt": "2026-11-22T02:01:14.549Z",
     "lastChangeId": "54d0a8ffafdb",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-11-28T03:48:37.828Z",
-    "salesChangeId": "3be0b5783747"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-11-29T02:56:01.682Z",
+    "salesChangeId": "9e178f191737"
   },
   {
     "name": "Klipsch - Reference R6 Earbud Headphones - Black",
@@ -567,9 +567,9 @@
     "objectID": "5184121",
     "updatedAt": "2026-11-21T03:03:33.759Z",
     "lastChangeId": "9aa3e1dd9431",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-09T01:35:11.432Z",
-    "salesChangeId": "a5261fe4d7d6"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-11-29T02:56:01.682Z",
+    "salesChangeId": "9e178f191737"
   },
   {
     "name": "Microsoft - Arc Touch Bluetooth Wireless Mouse - Gray",
@@ -673,7 +673,7 @@
       "lvl0": "Health, Fitness & Beauty"
     },
     "type": "Monitoring devices",
-    "price": 41.96,
+    "price": 43.47,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/8851586_sb.jpg",
     "url": "http://www.bestbuy.com/site/misfit-flash-activity-tracker-fuchsia/8851586.p?id=1219371610797&skuId=8851586&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -681,8 +681,8 @@
     "popularity": 3293,
     "rating": 5,
     "objectID": "8851586",
-    "updatedAt": "2026-11-12T02:47:45.859Z",
-    "lastChangeId": "f6717a2d23fc",
+    "updatedAt": "2026-11-29T02:56:01.682Z",
+    "lastChangeId": "9e178f191737",
     "on_sale": false,
     "salesUpdatedAt": "2026-10-28T01:06:30.107Z",
     "salesChangeId": "0b8a205ef82d"
@@ -743,9 +743,9 @@
     "objectID": "5559535",
     "updatedAt": "2026-11-27T04:01:16.458Z",
     "lastChangeId": "1c71e7d362d8",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-20T02:56:46.801Z",
-    "salesChangeId": "3d0e9a689d6a"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-11-29T02:56:01.682Z",
+    "salesChangeId": "9e178f191737"
   },
   {
     "name": "Canon - PowerShot SX710 HS 20.3-Megapixel Digital Camera - Red",
@@ -886,9 +886,9 @@
     "objectID": "1672647",
     "updatedAt": "2026-11-24T05:51:38.895Z",
     "lastChangeId": "aec34001adda",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-11-28T03:48:37.828Z",
-    "salesChangeId": "3be0b5783747"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-11-29T02:56:01.682Z",
+    "salesChangeId": "9e178f191737"
   },
   {
     "name": "Samsung - Galaxy S6 edge 4G with 128GB Memory Cell Phone - Black Sapphire (AT&T)",
@@ -1354,9 +1354,9 @@
     "objectID": "6748322",
     "updatedAt": "2026-11-25T04:50:15.526Z",
     "lastChangeId": "dd0692948cbd",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-11-27T04:01:16.458Z",
-    "salesChangeId": "1c71e7d362d8"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-11-29T02:56:01.682Z",
+    "salesChangeId": "9e178f191737"
   },
   {
     "name": "Nanette Lepore - Case for Samsung Galaxy S 5 Cell Phones - Red",
@@ -1373,7 +1373,7 @@
       "lvl2": "Cell Phones > Cell Phone Accessories > Cell Phone Cases & Clips"
     },
     "type": "Trend cases",
-    "price": 9.17,
+    "price": 9.82,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/7220029_sb.jpg",
     "url": "http://www.bestbuy.com/site/nanette-lepore-case-for-samsung-galaxy-s-5-cell-phones-red/7220029.p?id=1219258060173&skuId=7220029&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1381,8 +1381,8 @@
     "popularity": 2895,
     "rating": 2,
     "objectID": "7220029",
-    "updatedAt": "2026-11-20T02:56:46.801Z",
-    "lastChangeId": "3d0e9a689d6a",
+    "updatedAt": "2026-11-29T02:56:01.682Z",
+    "lastChangeId": "9e178f191737",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-26T04:03:10.618Z",
     "salesChangeId": "6c073a706545"
@@ -1748,7 +1748,7 @@
       "lvl2": "TV & Home Theater > CD & DVD Media Storage > Portable CD & DVD Storage"
     },
     "type": "Media storage",
-    "price": 34.13,
+    "price": 31.11,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/3898152_rb.jpg",
     "url": "http://www.bestbuy.com/site/case-logic-80-disc-koskin-dvd-album/3898152.p?id=1051826146254&skuId=3898152&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1756,8 +1756,8 @@
     "popularity": 8193,
     "rating": 2,
     "objectID": "3898152",
-    "updatedAt": "2026-11-28T03:48:37.828Z",
-    "lastChangeId": "3be0b5783747",
+    "updatedAt": "2026-11-29T02:56:01.682Z",
+    "lastChangeId": "9e178f191737",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-23T02:26:21.187Z",
     "salesChangeId": "dcde904680ab"
@@ -1951,7 +1951,7 @@
       "lvl3": "Cameras & Camcorders > Digital Camera Accessories > Tripods & Monopods > Monopods"
     },
     "type": "Action cam accy",
-    "price": 49.15,
+    "price": 45.68,
     "price_range": "50 - 100",
     "image": "https://cdn-demo.algolia.com/bestbuy/3285793_sb.jpg",
     "url": "http://www.bestbuy.com/site/gopole-evo-14-24-floating-extension-pole/3285793.p?id=1219090180132&skuId=3285793&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1959,8 +1959,8 @@
     "popularity": 6514,
     "rating": 2,
     "objectID": "3285793",
-    "updatedAt": "2026-11-16T01:47:29.197Z",
-    "lastChangeId": "bee261332b74",
+    "updatedAt": "2026-11-29T02:56:01.682Z",
+    "lastChangeId": "9e178f191737",
     "on_sale": false,
     "salesUpdatedAt": "2026-10-30T01:48:17.286Z",
     "salesChangeId": "3f09f17fc305"
@@ -2270,9 +2270,9 @@
     "objectID": "2219025",
     "updatedAt": "2026-11-08T01:14:53.563Z",
     "lastChangeId": "64bde1c42b72",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-11-28T03:48:37.828Z",
-    "salesChangeId": "3be0b5783747"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-11-29T02:56:01.682Z",
+    "salesChangeId": "9e178f191737"
   },
   {
     "name": "HP - Laserjet Pro m252dw Wireless Color Printer - Gray",
@@ -2409,7 +2409,7 @@
       "lvl3": "Cell Phones > Cell Phone Accessories > iPhone Accessories > iPhone Cases & Clips"
     },
     "type": "Battery cases",
-    "price": 70.03,
+    "price": 67.67,
     "price_range": "50 - 100",
     "image": "https://cdn-demo.algolia.com/bestbuy/7498284_sb.jpg",
     "url": "http://www.bestbuy.com/site/otterbox-resurgence-external-battery-case-for-apple-iphone-5-and-5s-glacier/7498284.p?id=1219275166028&skuId=7498284&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2417,8 +2417,8 @@
     "popularity": 2377,
     "rating": 4,
     "objectID": "7498284",
-    "updatedAt": "2026-11-22T02:01:14.549Z",
-    "lastChangeId": "54d0a8ffafdb",
+    "updatedAt": "2026-11-29T02:56:01.682Z",
+    "lastChangeId": "9e178f191737",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-25T04:50:15.526Z",
     "salesChangeId": "dd0692948cbd"
@@ -2506,9 +2506,9 @@
     "objectID": "7861118",
     "updatedAt": "2026-11-26T04:03:10.618Z",
     "lastChangeId": "6c073a706545",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-10T04:01:10.640Z",
-    "salesChangeId": "3bea2dca9ed1"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-11-29T02:56:01.682Z",
+    "salesChangeId": "9e178f191737"
   },
   {
     "name": "Apple - iPhone® 6s Plus Leather Case - Black",
@@ -2589,7 +2589,7 @@
       "lvl3": "Appliances > Washers & Dryers > Dryers > Electric Dryers"
     },
     "type": "Frnt load elec dryer",
-    "price": 1090.62,
+    "price": 1023.9,
     "price_range": "500 - 2000",
     "image": "https://cdn-demo.algolia.com/bestbuy/1803138_sb.jpg",
     "url": "http://www.bestbuy.com/site/lg-7-4-cu-ft-8-cycle-electric-dryer-white/1803138.p?id=1219510813760&skuId=1803138&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2597,8 +2597,8 @@
     "popularity": 4178,
     "rating": 3,
     "objectID": "1803138",
-    "updatedAt": "2026-11-27T04:01:16.458Z",
-    "lastChangeId": "1c71e7d362d8",
+    "updatedAt": "2026-11-29T02:56:01.682Z",
+    "lastChangeId": "9e178f191737",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-19T03:06:44.886Z",
     "salesChangeId": "60448c06f4c9"
@@ -2732,7 +2732,7 @@
       "lvl2": "Audio > Headphones > Earbud & In-Ear Headphones"
     },
     "type": "Earbud headphones",
-    "price": 10.75,
+    "price": 10.72,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/4788009_sb.jpg",
     "url": "http://www.bestbuy.com/site/sony-ex-series-earbud-headphones-black/4788009.p?id=1219105379733&skuId=4788009&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2740,8 +2740,8 @@
     "popularity": 279,
     "rating": 2,
     "objectID": "4788009",
-    "updatedAt": "2026-11-27T04:01:16.458Z",
-    "lastChangeId": "1c71e7d362d8",
+    "updatedAt": "2026-11-29T02:56:01.682Z",
+    "lastChangeId": "9e178f191737",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-27T04:01:16.458Z",
     "salesChangeId": "1c71e7d362d8"
@@ -2773,9 +2773,9 @@
     "objectID": "8615033",
     "updatedAt": "2026-11-22T02:01:14.549Z",
     "lastChangeId": "54d0a8ffafdb",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-10-27T01:21:48.803Z",
-    "salesChangeId": "0a257d003014"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-11-29T02:56:01.682Z",
+    "salesChangeId": "9e178f191737"
   },
   {
     "name": "DigiPower - High-Capacity Rechargeable Lithium-Ion Battery (2-Pack) - Black",
@@ -2848,7 +2848,7 @@
       "lvl1": "Audio > Home Audio"
     },
     "type": "Mht bookshelf spkrs",
-    "price": 428.39,
+    "price": 426.55,
     "price_range": "500 - 2000",
     "image": "https://cdn-demo.algolia.com/bestbuy/4826001_rb.jpg",
     "url": "http://www.bestbuy.com/site/bowers-wilkins-600-series-686-s2-5-2-way-bookshelf-loudspeakers-pair-black/4826001.p?id=1219103679555&skuId=4826001&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2856,8 +2856,8 @@
     "popularity": 8555,
     "rating": 4,
     "objectID": "4826001",
-    "updatedAt": "2026-11-26T04:03:10.618Z",
-    "lastChangeId": "6c073a706545",
+    "updatedAt": "2026-11-29T02:56:01.682Z",
+    "lastChangeId": "9e178f191737",
     "on_sale": false,
     "salesUpdatedAt": "2026-10-26T00:02:56.299Z",
     "salesChangeId": "53dffe43032d"

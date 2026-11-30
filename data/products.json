@@ -45,7 +45,7 @@
       "lvl3": "Audio > Home Audio > Speakers > Floor Speakers"
     },
     "type": "So speakers",
-    "price": 389.7,
+    "price": 375.82,
     "price_range": "200 - 500",
     "image": "https://cdn-demo.algolia.com/bestbuy/9679052_sb.jpg",
     "url": "http://www.bestbuy.com/site/polk-audio-tsx-series-tri-6-1-2-floorstanding-loudspeaker-each-cherry/9679052.p?id=1219034548099&skuId=9679052",
@@ -53,8 +53,8 @@
     "popularity": 1746,
     "rating": 6,
     "objectID": "9679052",
-    "updatedAt": "2026-11-29T02:56:01.682Z",
-    "lastChangeId": "9e178f191737",
+    "updatedAt": "2026-11-30T03:17:05.765Z",
+    "lastChangeId": "8c2e7e63b5f2",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-10T04:01:10.640Z",
     "salesChangeId": "3bea2dca9ed1"
@@ -80,9 +80,9 @@
     "objectID": "4388600",
     "updatedAt": "2026-11-22T02:01:14.549Z",
     "lastChangeId": "54d0a8ffafdb",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-11-29T02:56:01.682Z",
-    "salesChangeId": "9e178f191737"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-11-30T03:17:05.765Z",
+    "salesChangeId": "8c2e7e63b5f2"
   },
   {
     "name": "Pioneer Elite - 5-1/4\" 3-Way Bookshelf Speakers (Pair) - Black Ash Vinyl",
@@ -439,7 +439,7 @@
       "lvl2": "Appliances > Refrigerators > All Refrigerators"
     },
     "type": "French door refrig",
-    "price": 2458.32,
+    "price": 2486.36,
     "price_range": "> 2000",
     "image": "https://cdn-demo.algolia.com/bestbuy/8391062_sb.jpg",
     "url": "http://www.bestbuy.com/site/samsung-22-6-cu-ft-counter-depth-4-door-french-door-refrigerator-with-thru-the-door-ice-and-water-stainless-steel/8391062.p?id=1218874431179&skuId=8391062&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -447,8 +447,8 @@
     "popularity": 1378,
     "rating": 4,
     "objectID": "8391062",
-    "updatedAt": "2026-11-02T01:25:15.691Z",
-    "lastChangeId": "d0e64d813158",
+    "updatedAt": "2026-11-30T03:17:05.765Z",
+    "lastChangeId": "8c2e7e63b5f2",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-13T02:30:13.224Z",
     "salesChangeId": "dc4c64a9af72"
@@ -497,7 +497,7 @@
       "lvl2": "Audio > Headphones > All Headphones"
     },
     "type": "Earbud headphones",
-    "price": 61.6,
+    "price": 58.2,
     "price_range": "50 - 100",
     "image": "https://cdn-demo.algolia.com/bestbuy/4946038_sb.jpg",
     "url": "http://www.bestbuy.com/site/klipsch-reference-r6-earbud-headphones-black/4946038.p?id=1219120332523&skuId=4946038&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -505,8 +505,8 @@
     "popularity": 4478,
     "rating": 4,
     "objectID": "4946038",
-    "updatedAt": "2026-11-27T04:01:16.458Z",
-    "lastChangeId": "1c71e7d362d8",
+    "updatedAt": "2026-11-30T03:17:05.765Z",
+    "lastChangeId": "8c2e7e63b5f2",
     "on_sale": false,
     "salesUpdatedAt": "2026-10-23T00:30:29.851Z",
     "salesChangeId": "1a4bb110d76a"
@@ -567,9 +567,9 @@
     "objectID": "5184121",
     "updatedAt": "2026-11-21T03:03:33.759Z",
     "lastChangeId": "9aa3e1dd9431",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-11-29T02:56:01.682Z",
-    "salesChangeId": "9e178f191737"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-11-30T03:17:05.765Z",
+    "salesChangeId": "8c2e7e63b5f2"
   },
   {
     "name": "Microsoft - Arc Touch Bluetooth Wireless Mouse - Gray",
@@ -743,9 +743,9 @@
     "objectID": "5559535",
     "updatedAt": "2026-11-27T04:01:16.458Z",
     "lastChangeId": "1c71e7d362d8",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-11-29T02:56:01.682Z",
-    "salesChangeId": "9e178f191737"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-11-30T03:17:05.765Z",
+    "salesChangeId": "8c2e7e63b5f2"
   },
   {
     "name": "Canon - PowerShot SX710 HS 20.3-Megapixel Digital Camera - Red",
@@ -1441,9 +1441,9 @@
     "objectID": "1464143",
     "updatedAt": "2026-10-29T01:41:24.963Z",
     "lastChangeId": "c6450f197761",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-13T02:30:13.224Z",
-    "salesChangeId": "dc4c64a9af72"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-11-30T03:17:05.765Z",
+    "salesChangeId": "8c2e7e63b5f2"
   },
   {
     "name": "Amana - 3.5 Cu. Ft. 9-Cycle High-Efficiency Top-Loading Washer - White",
@@ -1470,9 +1470,9 @@
     "objectID": "4612038",
     "updatedAt": "2026-11-23T02:26:21.187Z",
     "lastChangeId": "dcde904680ab",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-21T03:03:33.759Z",
-    "salesChangeId": "9aa3e1dd9431"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-11-30T03:17:05.765Z",
+    "salesChangeId": "8c2e7e63b5f2"
   },
   {
     "name": "kate spade new york - Snap-On Case for Apple® iPad® mini, iPad mini 2 and iPad mini 3 - Multi",
@@ -1636,7 +1636,7 @@
       "lvl2": "Computers & Tablets > Tablets > iPad"
     },
     "type": "Apple wifi",
-    "price": 526.06,
+    "price": 510.13,
     "price_range": "200 - 500",
     "image": "https://cdn-demo.algolia.com/bestbuy/2881022_sb.jpg",
     "url": "http://www.bestbuy.com/site/apple-ipad-air-2-wi-fi16gb-silver/2881022.p?id=1219084308979&skuId=2881022&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1644,8 +1644,8 @@
     "popularity": 9682,
     "rating": 4,
     "objectID": "2881022",
-    "updatedAt": "2026-11-27T04:01:16.458Z",
-    "lastChangeId": "1c71e7d362d8",
+    "updatedAt": "2026-11-30T03:17:05.765Z",
+    "lastChangeId": "8c2e7e63b5f2",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-15T01:42:39.241Z",
     "salesChangeId": "f2dd9cdaaea7"
@@ -1700,9 +1700,9 @@
     "objectID": "7841289",
     "updatedAt": "2026-11-05T02:09:57.347Z",
     "lastChangeId": "088d9b412b17",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-26T04:03:10.618Z",
-    "salesChangeId": "6c073a706545"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-11-30T03:17:05.765Z",
+    "salesChangeId": "8c2e7e63b5f2"
   },
   {
     "name": "KitchenAid - Artisan Series Tilt-Head Stand Mixer - Green Apple",
@@ -2017,9 +2017,9 @@
     "objectID": "4338620",
     "updatedAt": "2026-11-22T02:01:14.549Z",
     "lastChangeId": "54d0a8ffafdb",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-10-16T00:12:54.180Z",
-    "salesChangeId": "4fdb3a9588ed"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-11-30T03:17:05.765Z",
+    "salesChangeId": "8c2e7e63b5f2"
   },
   {
     "name": "Best Buy GC - $15 Gift Card",
@@ -2229,7 +2229,7 @@
       "lvl1": "Computers & Tablets > Hard Drives & Storage"
     },
     "type": "Hard drive accy",
-    "price": 12.13,
+    "price": 11.01,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/7148005_sb.jpg",
     "url": "http://www.bestbuy.com/site/insignia-hard-shell-case-for-most-portable-hard-drives-black/7148005.p?id=1219255551977&skuId=7148005&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2237,8 +2237,8 @@
     "popularity": 5377,
     "rating": 6,
     "objectID": "7148005",
-    "updatedAt": "2026-11-04T02:05:18.670Z",
-    "lastChangeId": "9f5ea3000d3c",
+    "updatedAt": "2026-11-30T03:17:05.765Z",
+    "lastChangeId": "8c2e7e63b5f2",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-22T02:01:14.549Z",
     "salesChangeId": "54d0a8ffafdb"
@@ -2291,7 +2291,7 @@
       "lvl3": "Office Electronics > Printers, Ink & Toner > All Printers > Laser Printers"
     },
     "type": "Laser",
-    "price": 384.92,
+    "price": 371.02,
     "price_range": "200 - 500",
     "image": "https://cdn-demo.algolia.com/bestbuy/3566034_sb.jpg",
     "url": "http://www.bestbuy.com/site/hp-laserjet-pro-m252dw-wireless-color-printer-gray/3566034.p?id=1219588127953&skuId=3566034&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2299,8 +2299,8 @@
     "popularity": 5975,
     "rating": 1,
     "objectID": "3566034",
-    "updatedAt": "2026-11-18T03:33:52.621Z",
-    "lastChangeId": "daafd373538c",
+    "updatedAt": "2026-11-30T03:17:05.765Z",
+    "lastChangeId": "8c2e7e63b5f2",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-04T02:05:18.670Z",
     "salesChangeId": "9f5ea3000d3c"
@@ -2378,7 +2378,7 @@
       "lvl2": "Car Electronics & GPS > Deck Installation Parts > Deck Harnesses"
     },
     "type": "Deck harness",
-    "price": 17.91,
+    "price": 19.52,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/9437807_sb.jpg",
     "url": "http://www.bestbuy.com/site/metra-radio-wire-harness-adapter-for-select-hyundai-and-kia-vehicles-multi/9437807.p?id=1218105185222&skuId=9437807&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2386,8 +2386,8 @@
     "popularity": 3477,
     "rating": 1,
     "objectID": "9437807",
-    "updatedAt": "2026-11-25T04:50:15.526Z",
-    "lastChangeId": "dd0692948cbd",
+    "updatedAt": "2026-11-30T03:17:05.765Z",
+    "lastChangeId": "8c2e7e63b5f2",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-21T03:03:33.759Z",
     "salesChangeId": "9aa3e1dd9431"
@@ -2506,9 +2506,9 @@
     "objectID": "7861118",
     "updatedAt": "2026-11-26T04:03:10.618Z",
     "lastChangeId": "6c073a706545",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-11-29T02:56:01.682Z",
-    "salesChangeId": "9e178f191737"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-11-30T03:17:05.765Z",
+    "salesChangeId": "8c2e7e63b5f2"
   },
   {
     "name": "Apple - iPhone® 6s Plus Leather Case - Black",
@@ -2589,7 +2589,7 @@
       "lvl3": "Appliances > Washers & Dryers > Dryers > Electric Dryers"
     },
     "type": "Frnt load elec dryer",
-    "price": 1023.9,
+    "price": 1110.75,
     "price_range": "500 - 2000",
     "image": "https://cdn-demo.algolia.com/bestbuy/1803138_sb.jpg",
     "url": "http://www.bestbuy.com/site/lg-7-4-cu-ft-8-cycle-electric-dryer-white/1803138.p?id=1219510813760&skuId=1803138&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2597,8 +2597,8 @@
     "popularity": 4178,
     "rating": 3,
     "objectID": "1803138",
-    "updatedAt": "2026-11-29T02:56:01.682Z",
-    "lastChangeId": "9e178f191737",
+    "updatedAt": "2026-11-30T03:17:05.765Z",
+    "lastChangeId": "8c2e7e63b5f2",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-19T03:06:44.886Z",
     "salesChangeId": "60448c06f4c9"
@@ -2682,9 +2682,9 @@
     "objectID": "4357801",
     "updatedAt": "2026-11-23T02:26:21.187Z",
     "lastChangeId": "dcde904680ab",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-23T02:26:21.187Z",
-    "salesChangeId": "dcde904680ab"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-11-30T03:17:05.765Z",
+    "salesChangeId": "8c2e7e63b5f2"
   },
   {
     "name": "Frigidaire - Gallery 5.0 Cu. Ft. Self-Cleaning Freestanding Gas Convection Range - Stainless Steel",
@@ -2703,7 +2703,7 @@
       "lvl3": "Appliances > Ranges, Cooktops & Ovens > Ranges > Gas Ranges"
     },
     "type": "Gas range",
-    "price": 1681.88,
+    "price": 1580.69,
     "price_range": "500 - 2000",
     "image": "https://cdn-demo.algolia.com/bestbuy/5012138_sb.jpg",
     "url": "http://www.bestbuy.com/site/frigidaire-gallery-5-0-cu-ft-self-cleaning-freestanding-gas-convection-range-stainless-steel/5012138.p?id=1219652224879&skuId=5012138&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2711,8 +2711,8 @@
     "popularity": 6755,
     "rating": 5,
     "objectID": "5012138",
-    "updatedAt": "2026-11-19T03:06:44.886Z",
-    "lastChangeId": "60448c06f4c9",
+    "updatedAt": "2026-11-30T03:17:05.765Z",
+    "lastChangeId": "8c2e7e63b5f2",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-06T02:10:19.604Z",
     "salesChangeId": "c746073c7137"
@@ -2763,7 +2763,7 @@
       "lvl3": "Cell Phones > Cell Phone Accessories > iPhone Accessories > iPhone Cases & Clips"
     },
     "type": "Trend cases",
-    "price": 1.29,
+    "price": 1.37,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/8615033_sb.jpg",
     "url": "http://www.bestbuy.com/site/dynex-case-for-apple-iphone-5s-gray/8615033.p?id=1219357509352&skuId=8615033&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2771,11 +2771,11 @@
     "popularity": 7417,
     "rating": 1,
     "objectID": "8615033",
-    "updatedAt": "2026-11-22T02:01:14.549Z",
-    "lastChangeId": "54d0a8ffafdb",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-11-29T02:56:01.682Z",
-    "salesChangeId": "9e178f191737"
+    "updatedAt": "2026-11-30T03:17:05.765Z",
+    "lastChangeId": "8c2e7e63b5f2",
+    "on_sale": false,
+    "salesUpdatedAt": "2026-11-30T03:17:05.765Z",
+    "salesChangeId": "8c2e7e63b5f2"
   },
   {
     "name": "DigiPower - High-Capacity Rechargeable Lithium-Ion Battery (2-Pack) - Black",

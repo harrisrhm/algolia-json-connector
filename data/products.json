@@ -101,7 +101,7 @@
       "lvl3": "Audio > Home Audio > Speakers > Bookshelf Speakers"
     },
     "type": "Mht bookshelf spkrs",
-    "price": 1049.16,
+    "price": 955.59,
     "price_range": "500 - 2000",
     "image": "https://cdn-demo.algolia.com/bestbuy/8672031_sb.jpg",
     "url": "http://www.bestbuy.com/site/pioneer-elite-5-1-4-3-way-bookshelf-speakers-pair-black-ash-vinyl/8672031.p?id=1219357510788&skuId=8672031&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -109,8 +109,8 @@
     "popularity": 2065,
     "rating": 1,
     "objectID": "8672031",
-    "updatedAt": "2026-10-25T00:10:21.780Z",
-    "lastChangeId": "cdbd3993cccc",
+    "updatedAt": "2026-12-01T10:35:58.738Z",
+    "lastChangeId": "75c027e422e7",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-28T03:48:37.828Z",
     "salesChangeId": "3be0b5783747"
@@ -283,9 +283,9 @@
     "objectID": "6405117",
     "updatedAt": "2026-11-13T02:30:13.224Z",
     "lastChangeId": "dc4c64a9af72",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-25T04:50:15.526Z",
-    "salesChangeId": "dd0692948cbd"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-01T10:35:58.738Z",
+    "salesChangeId": "75c027e422e7"
   },
   {
     "name": "Apple - iPhone 6 Plus 64GB - Space Gray (Verizon Wireless)",
@@ -300,7 +300,7 @@
       "lvl1": "Cell Phones > All Cell Phones with Plans"
     },
     "type": "Vzw iphone handset",
-    "price": 780.4,
+    "price": 853.67,
     "price_range": "500 - 2000",
     "image": "https://cdn-demo.algolia.com/bestbuy/7642139_sb.jpg",
     "url": "http://www.bestbuy.com/site/apple-iphone-6-plus-64gb-space-gray-verizon-wireless/7642139.p?id=1219289510856&skuId=7642139&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -308,8 +308,8 @@
     "popularity": 9599,
     "rating": 5,
     "objectID": "7642139",
-    "updatedAt": "2026-11-24T05:51:38.895Z",
-    "lastChangeId": "aec34001adda",
+    "updatedAt": "2026-12-01T10:35:58.738Z",
+    "lastChangeId": "75c027e422e7",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-23T02:26:21.187Z",
     "salesChangeId": "dcde904680ab"
@@ -648,7 +648,7 @@
       "lvl3": "Cell Phones > Cell Phone Accessories > iPhone Accessories > iPhone Cases & Clips"
     },
     "type": "Trend cases",
-    "price": 49.64,
+    "price": 51.38,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/8347086_sb.jpg",
     "url": "http://www.bestbuy.com/site/kate-spade-new-york-laventura-hybrid-hard-shell-case-for-apple-iphone-5-and-5s-red-navy-blush/8347086.p?id=1219325221802&skuId=8347086&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -656,8 +656,8 @@
     "popularity": 4766,
     "rating": 1,
     "objectID": "8347086",
-    "updatedAt": "2026-11-25T04:50:15.526Z",
-    "lastChangeId": "dd0692948cbd",
+    "updatedAt": "2026-12-01T10:35:58.738Z",
+    "lastChangeId": "75c027e422e7",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-10T04:01:10.640Z",
     "salesChangeId": "3bea2dca9ed1"
@@ -673,7 +673,7 @@
       "lvl0": "Health, Fitness & Beauty"
     },
     "type": "Monitoring devices",
-    "price": 43.47,
+    "price": 41.58,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/8851586_sb.jpg",
     "url": "http://www.bestbuy.com/site/misfit-flash-activity-tracker-fuchsia/8851586.p?id=1219371610797&skuId=8851586&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -681,11 +681,11 @@
     "popularity": 3293,
     "rating": 5,
     "objectID": "8851586",
-    "updatedAt": "2026-11-29T02:56:01.682Z",
-    "lastChangeId": "9e178f191737",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-10-28T01:06:30.107Z",
-    "salesChangeId": "0b8a205ef82d"
+    "updatedAt": "2026-12-01T10:35:58.738Z",
+    "lastChangeId": "75c027e422e7",
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-01T10:35:58.738Z",
+    "salesChangeId": "75c027e422e7"
   },
   {
     "name": "Definitive Technology - SuperCube 2000 7-1/2\" 650W Powered Subwoofer - Black",
@@ -1168,7 +1168,7 @@
       "lvl1": "Appliances > Small Kitchen Appliances"
     },
     "type": "So slow cooker",
-    "price": 55.02,
+    "price": 52.29,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/1857649_rb.jpg",
     "url": "http://www.bestbuy.com/site/elite-platinum-8-1-2-quart-slow-cooker-stainless-steel/1857649.p?id=1219066200149&skuId=1857649",
@@ -1176,8 +1176,8 @@
     "popularity": 7210,
     "rating": 4,
     "objectID": "1857649",
-    "updatedAt": "2026-11-13T02:30:13.224Z",
-    "lastChangeId": "dc4c64a9af72",
+    "updatedAt": "2026-12-01T10:35:58.738Z",
+    "lastChangeId": "75c027e422e7",
     "on_sale": false,
     "salesUpdatedAt": "2026-10-29T01:41:24.963Z",
     "salesChangeId": "c6450f197761"
@@ -1441,9 +1441,9 @@
     "objectID": "1464143",
     "updatedAt": "2026-10-29T01:41:24.963Z",
     "lastChangeId": "c6450f197761",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-11-30T03:17:05.765Z",
-    "salesChangeId": "8c2e7e63b5f2"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-01T10:35:58.738Z",
+    "salesChangeId": "75c027e422e7"
   },
   {
     "name": "Amana - 3.5 Cu. Ft. 9-Cycle High-Efficiency Top-Loading Washer - White",
@@ -1470,9 +1470,9 @@
     "objectID": "4612038",
     "updatedAt": "2026-11-23T02:26:21.187Z",
     "lastChangeId": "dcde904680ab",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-11-30T03:17:05.765Z",
-    "salesChangeId": "8c2e7e63b5f2"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-01T10:35:58.738Z",
+    "salesChangeId": "75c027e422e7"
   },
   {
     "name": "kate spade new york - Snap-On Case for Apple® iPad® mini, iPad mini 2 and iPad mini 3 - Multi",
@@ -1663,7 +1663,7 @@
       "lvl1": "TV & Home Theater > TV Antennas"
     },
     "type": "Ht antennas",
-    "price": 121.38,
+    "price": 127.7,
     "price_range": "50 - 100",
     "image": "https://cdn-demo.algolia.com/bestbuy/6847298_sb.jpg",
     "url": "http://www.bestbuy.com/site/antennas-direct-clearstream-2v-long-range-hdtv-antenna-black-silver/6847298.p?id=1218809260470&skuId=6847298&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1671,8 +1671,8 @@
     "popularity": 9788,
     "rating": 4,
     "objectID": "6847298",
-    "updatedAt": "2026-11-15T01:42:39.241Z",
-    "lastChangeId": "f2dd9cdaaea7",
+    "updatedAt": "2026-12-01T10:35:58.738Z",
+    "lastChangeId": "75c027e422e7",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-26T04:03:10.618Z",
     "salesChangeId": "6c073a706545"
@@ -1700,9 +1700,9 @@
     "objectID": "7841289",
     "updatedAt": "2026-11-05T02:09:57.347Z",
     "lastChangeId": "088d9b412b17",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-11-30T03:17:05.765Z",
-    "salesChangeId": "8c2e7e63b5f2"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-01T10:35:58.738Z",
+    "salesChangeId": "75c027e422e7"
   },
   {
     "name": "KitchenAid - Artisan Series Tilt-Head Stand Mixer - Green Apple",
@@ -1845,9 +1845,9 @@
     "objectID": "2390284",
     "updatedAt": "2026-10-26T00:02:56.299Z",
     "lastChangeId": "53dffe43032d",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-16T01:47:29.197Z",
-    "salesChangeId": "bee261332b74"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-01T10:35:58.738Z",
+    "salesChangeId": "75c027e422e7"
   },
   {
     "name": "Samsung - Galaxy Tab 4 - 7\" - 8GB - Black",
@@ -1864,7 +1864,7 @@
       "lvl2": "Computers & Tablets > Tablets > All Tablets"
     },
     "type": "Samsung wifi",
-    "price": 112.47,
+    "price": 123.03,
     "price_range": "100 - 200",
     "image": "https://cdn-demo.algolia.com/bestbuy/5420045_sb.jpg",
     "url": "http://www.bestbuy.com/site/samsung-galaxy-tab-4-7-8gb-black/5420045.p?id=1219127073673&skuId=5420045&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1872,8 +1872,8 @@
     "popularity": 1031,
     "rating": 1,
     "objectID": "5420045",
-    "updatedAt": "2026-11-18T03:33:52.621Z",
-    "lastChangeId": "daafd373538c",
+    "updatedAt": "2026-12-01T10:35:58.738Z",
+    "lastChangeId": "75c027e422e7",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-24T05:51:38.895Z",
     "salesChangeId": "aec34001adda"
@@ -2017,9 +2017,9 @@
     "objectID": "4338620",
     "updatedAt": "2026-11-22T02:01:14.549Z",
     "lastChangeId": "54d0a8ffafdb",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-11-30T03:17:05.765Z",
-    "salesChangeId": "8c2e7e63b5f2"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-01T10:35:58.738Z",
+    "salesChangeId": "75c027e422e7"
   },
   {
     "name": "Best Buy GC - $15 Gift Card",
@@ -2119,7 +2119,7 @@
       "lvl2": "TV & Home Theater > Speaker Stands & Mounts > Speaker Stands"
     },
     "type": "Mht floor speakers",
-    "price": 178.87,
+    "price": 180.59,
     "price_range": "100 - 200",
     "image": "https://cdn-demo.algolia.com/bestbuy/1197018_sb.jpg",
     "url": "http://www.bestbuy.com/site/bowers-wilkins-stav-24-s2-speaker-stands-pair-black/1197018.p?id=1219478144520&skuId=1197018&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2127,8 +2127,8 @@
     "popularity": 8537,
     "rating": 1,
     "objectID": "1197018",
-    "updatedAt": "2026-11-20T02:56:46.801Z",
-    "lastChangeId": "3d0e9a689d6a",
+    "updatedAt": "2026-12-01T10:35:58.738Z",
+    "lastChangeId": "75c027e422e7",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-07T01:45:00.607Z",
     "salesChangeId": "4803a4216ddf"
@@ -2477,9 +2477,9 @@
     "objectID": "9294166",
     "updatedAt": "2026-11-17T04:24:07.832Z",
     "lastChangeId": "21308b94d739",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-22T02:01:14.549Z",
-    "salesChangeId": "54d0a8ffafdb"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-01T10:35:58.738Z",
+    "salesChangeId": "75c027e422e7"
   },
   {
     "name": "Philips - hue Lux LED Starter Kit - Soft White",
@@ -2496,7 +2496,7 @@
       "lvl2": "Connected Home > Smart Lighting > Smart Lighting Kits"
     },
     "type": "Home automation",
-    "price": 77.41,
+    "price": 70.82,
     "price_range": "50 - 100",
     "image": "https://cdn-demo.algolia.com/bestbuy/7861118_sb.jpg",
     "url": "http://www.bestbuy.com/site/philips-hue-lux-led-starter-kit-soft-white/7861118.p?id=1219298189042&skuId=7861118&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2504,8 +2504,8 @@
     "popularity": 2182,
     "rating": 5,
     "objectID": "7861118",
-    "updatedAt": "2026-11-26T04:03:10.618Z",
-    "lastChangeId": "6c073a706545",
+    "updatedAt": "2026-12-01T10:35:58.738Z",
+    "lastChangeId": "75c027e422e7",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-30T03:17:05.765Z",
     "salesChangeId": "8c2e7e63b5f2"
@@ -2568,9 +2568,9 @@
     "objectID": "3839052",
     "updatedAt": "2026-11-10T04:01:10.640Z",
     "lastChangeId": "3bea2dca9ed1",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-18T03:33:52.621Z",
-    "salesChangeId": "daafd373538c"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-01T10:35:58.738Z",
+    "salesChangeId": "75c027e422e7"
   },
   {
     "name": "LG - 7.4 Cu. Ft. 8-Cycle Electric Dryer - White",
@@ -2682,9 +2682,9 @@
     "objectID": "4357801",
     "updatedAt": "2026-11-23T02:26:21.187Z",
     "lastChangeId": "dcde904680ab",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-11-30T03:17:05.765Z",
-    "salesChangeId": "8c2e7e63b5f2"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-01T10:35:58.738Z",
+    "salesChangeId": "75c027e422e7"
   },
   {
     "name": "Frigidaire - Gallery 5.0 Cu. Ft. Self-Cleaning Freestanding Gas Convection Range - Stainless Steel",
@@ -2821,7 +2821,7 @@
       "lvl2": "Audio > Headphones > On-Ear Headphones"
     },
     "type": "Wireless on/over ear",
-    "price": 59.09,
+    "price": 58.94,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/4375610_sb.jpg",
     "url": "http://www.bestbuy.com/site/skullcandy-uproar-on-ear-wireless-headphones-black/4375610.p?id=1219740707347&skuId=4375610&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2829,8 +2829,8 @@
     "popularity": 546,
     "rating": 2,
     "objectID": "4375610",
-    "updatedAt": "2026-11-09T01:35:11.432Z",
-    "lastChangeId": "a5261fe4d7d6",
+    "updatedAt": "2026-12-01T10:35:58.738Z",
+    "lastChangeId": "75c027e422e7",
     "on_sale": false,
     "salesUpdatedAt": "2026-10-14T01:03:28.696Z",
     "salesChangeId": "35cff98e932c"

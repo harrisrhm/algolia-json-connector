@@ -242,7 +242,7 @@
       "lvl0": "Household Essentials"
     },
     "type": "Photo speciality",
-    "price": 19.23,
+    "price": 19.28,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/4235012_sb.jpg",
     "url": "http://www.bestbuy.com/site/insignia-led-handheld-flashlight-black/4235012.p?id=1219621585161&skuId=4235012&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -250,8 +250,8 @@
     "popularity": 5726,
     "rating": 5,
     "objectID": "4235012",
-    "updatedAt": "2026-11-24T05:51:38.895Z",
-    "lastChangeId": "aec34001adda",
+    "updatedAt": "2026-12-03T21:25:58.968Z",
+    "lastChangeId": "f9083aa9ee76",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-21T03:03:33.759Z",
     "salesChangeId": "9aa3e1dd9431"
@@ -273,7 +273,7 @@
       "lvl3": "Cameras & Camcorders > Digital Camera Accessories > Camera Batteries & Power > Camera Cables"
     },
     "type": "Misc camera acces",
-    "price": 31.46,
+    "price": 30.76,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/6405117_sb.jpg",
     "url": "http://www.bestbuy.com/site/insignia-6-mini-micro-hdmi-cable-black/6405117.p?id=1219215993751&skuId=6405117&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -281,8 +281,8 @@
     "popularity": 5560,
     "rating": 5,
     "objectID": "6405117",
-    "updatedAt": "2026-11-13T02:30:13.224Z",
-    "lastChangeId": "dc4c64a9af72",
+    "updatedAt": "2026-12-03T21:25:58.968Z",
+    "lastChangeId": "f9083aa9ee76",
     "on_sale": false,
     "salesUpdatedAt": "2026-12-02T17:20:09.512Z",
     "salesChangeId": "7ba0d0e00797"
@@ -704,7 +704,7 @@
       "lvl3": "Audio > Home Audio > Speakers > Subwoofer Speakers"
     },
     "type": "Mht subwoofer",
-    "price": 532.29,
+    "price": 510.07,
     "price_range": "500 - 2000",
     "image": "https://cdn-demo.algolia.com/bestbuy/1312503_rb.jpg",
     "url": "http://www.bestbuy.com/site/definitive-technology-supercube-2000-7-1-2-650w-powered-subwoofer-black/1312503.p?id=1219047791312&skuId=1312503&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -712,8 +712,8 @@
     "popularity": 7725,
     "rating": 1,
     "objectID": "1312503",
-    "updatedAt": "2026-11-04T02:05:18.670Z",
-    "lastChangeId": "9f5ea3000d3c",
+    "updatedAt": "2026-12-03T21:25:58.968Z",
+    "lastChangeId": "f9083aa9ee76",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-04T02:05:18.670Z",
     "salesChangeId": "9f5ea3000d3c"
@@ -820,7 +820,7 @@
       "lvl2": "Cameras & Camcorders > Digital Camera Accessories > Filters & Accessories"
     },
     "type": "Misc camera acces",
-    "price": 24.64,
+    "price": 23.96,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/3290125_rb.jpg",
     "url": "http://www.bestbuy.com/site/bower-52mm-lens-filter-kit-clear-gray-black/3290125.p?id=1218391166671&skuId=3290125&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -828,8 +828,8 @@
     "popularity": 8583,
     "rating": 1,
     "objectID": "3290125",
-    "updatedAt": "2026-11-26T04:03:10.618Z",
-    "lastChangeId": "6c073a706545",
+    "updatedAt": "2026-12-03T21:25:58.968Z",
+    "lastChangeId": "f9083aa9ee76",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-12T02:47:45.859Z",
     "salesChangeId": "f6717a2d23fc"
@@ -859,9 +859,9 @@
     "objectID": "7476233",
     "updatedAt": "2026-11-28T03:48:37.828Z",
     "lastChangeId": "3be0b5783747",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-25T04:50:15.526Z",
-    "salesChangeId": "dd0692948cbd"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-03T21:25:58.968Z",
+    "salesChangeId": "f9083aa9ee76"
   },
   {
     "name": "iSimple - CallJax 3.5mm Audio Cable - Black",
@@ -961,7 +961,7 @@
       "lvl2": "Housewares > Household Batteries > Specialty Batteries"
     },
     "type": "Photo speciality",
-    "price": 4.44,
+    "price": 4.49,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/2760593_sb.jpg",
     "url": "http://www.bestbuy.com/site/energizer-a23-silver-oxide-batteries-2-pack-silver/2760593.p?id=1218371788691&skuId=2760593&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -969,8 +969,8 @@
     "popularity": 7168,
     "rating": 4,
     "objectID": "2760593",
-    "updatedAt": "2026-11-22T02:01:14.549Z",
-    "lastChangeId": "54d0a8ffafdb",
+    "updatedAt": "2026-12-03T21:25:58.968Z",
+    "lastChangeId": "f9083aa9ee76",
     "on_sale": false,
     "salesUpdatedAt": "2026-10-17T00:15:52.485Z",
     "salesChangeId": "d780c33624d3"
@@ -1383,9 +1383,9 @@
     "objectID": "7220029",
     "updatedAt": "2026-11-29T02:56:01.682Z",
     "lastChangeId": "9e178f191737",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-02T17:20:09.512Z",
-    "salesChangeId": "7ba0d0e00797"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-03T21:25:58.968Z",
+    "salesChangeId": "f9083aa9ee76"
   },
   {
     "name": "Philips Norelco - Replacement Shaving Head for 1100 Series SensoTouch Razors - Silver/Black",
@@ -1431,7 +1431,7 @@
       "lvl2": "Computers & Tablets > Laptop Accessories > Laptop Bags & Cases"
     },
     "type": "So computer battery",
-    "price": 27.88,
+    "price": 26.59,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/1464143_sb.jpg",
     "url": "http://www.bestbuy.com/site/case-logic-neoprene-laptop-sleeve-black/1464143.p?id=1218261401323&skuId=1464143",
@@ -1439,8 +1439,8 @@
     "popularity": 8177,
     "rating": 3,
     "objectID": "1464143",
-    "updatedAt": "2026-10-29T01:41:24.963Z",
-    "lastChangeId": "c6450f197761",
+    "updatedAt": "2026-12-03T21:25:58.968Z",
+    "lastChangeId": "f9083aa9ee76",
     "on_sale": false,
     "salesUpdatedAt": "2026-12-01T10:35:58.738Z",
     "salesChangeId": "75c027e422e7"
@@ -1497,9 +1497,9 @@
     "objectID": "8529018",
     "updatedAt": "2026-11-13T02:30:13.224Z",
     "lastChangeId": "dc4c64a9af72",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-02T17:20:09.512Z",
-    "salesChangeId": "7ba0d0e00797"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-03T21:25:58.968Z",
+    "salesChangeId": "f9083aa9ee76"
   },
   {
     "name": "Bose® - CineMate® 15 Home Theater Speaker System - Black",
@@ -1578,7 +1578,7 @@
       "lvl3": "Video Games > Video Game Accessories > PC Gaming Controllers > Game Pads"
     },
     "type": "Gaming controllers",
-    "price": 60.12,
+    "price": 55.69,
     "price_range": "50 - 100",
     "image": "https://cdn-demo.algolia.com/bestbuy/8077023_sb.jpg",
     "url": "http://www.bestbuy.com/site/nvidia-shield-wireless-controller-black/8077023.p?id=1219309057521&skuId=8077023&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1586,8 +1586,8 @@
     "popularity": 2592,
     "rating": 2,
     "objectID": "8077023",
-    "updatedAt": "2026-11-01T00:54:18.887Z",
-    "lastChangeId": "ae8e637ae8a4",
+    "updatedAt": "2026-12-03T21:25:58.968Z",
+    "lastChangeId": "f9083aa9ee76",
     "on_sale": false,
     "salesUpdatedAt": "2026-10-24T00:26:09.755Z",
     "salesChangeId": "a10d0846e308"
@@ -1636,7 +1636,7 @@
       "lvl2": "Computers & Tablets > Tablets > iPad"
     },
     "type": "Apple wifi",
-    "price": 532.13,
+    "price": 486.12,
     "price_range": "200 - 500",
     "image": "https://cdn-demo.algolia.com/bestbuy/2881022_sb.jpg",
     "url": "http://www.bestbuy.com/site/apple-ipad-air-2-wi-fi16gb-silver/2881022.p?id=1219084308979&skuId=2881022&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1644,8 +1644,8 @@
     "popularity": 9682,
     "rating": 4,
     "objectID": "2881022",
-    "updatedAt": "2026-12-02T17:20:09.512Z",
-    "lastChangeId": "7ba0d0e00797",
+    "updatedAt": "2026-12-03T21:25:58.968Z",
+    "lastChangeId": "f9083aa9ee76",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-15T01:42:39.241Z",
     "salesChangeId": "f2dd9cdaaea7"
@@ -1663,7 +1663,7 @@
       "lvl1": "TV & Home Theater > TV Antennas"
     },
     "type": "Ht antennas",
-    "price": 127.7,
+    "price": 136.81,
     "price_range": "50 - 100",
     "image": "https://cdn-demo.algolia.com/bestbuy/6847298_sb.jpg",
     "url": "http://www.bestbuy.com/site/antennas-direct-clearstream-2v-long-range-hdtv-antenna-black-silver/6847298.p?id=1218809260470&skuId=6847298&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1671,8 +1671,8 @@
     "popularity": 9788,
     "rating": 4,
     "objectID": "6847298",
-    "updatedAt": "2026-12-01T10:35:58.738Z",
-    "lastChangeId": "75c027e422e7",
+    "updatedAt": "2026-12-03T21:25:58.968Z",
+    "lastChangeId": "f9083aa9ee76",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-26T04:03:10.618Z",
     "salesChangeId": "6c073a706545"
@@ -1787,9 +1787,9 @@
     "objectID": "6608007",
     "updatedAt": "2026-10-03T01:01:48.356Z",
     "lastChangeId": "087110c22813",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-16T01:47:29.197Z",
-    "salesChangeId": "bee261332b74"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-03T21:25:58.968Z",
+    "salesChangeId": "f9083aa9ee76"
   },
   {
     "name": "mophie - Juice Pack External Battery Case for Samsung Galaxy S6 edge Cell Phones - Black",
@@ -2156,9 +2156,9 @@
     "objectID": "7640131",
     "updatedAt": "2026-11-25T04:50:15.526Z",
     "lastChangeId": "dd0692948cbd",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-10-03T01:01:48.356Z",
-    "salesChangeId": "087110c22813"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-03T21:25:58.968Z",
+    "salesChangeId": "f9083aa9ee76"
   },
   {
     "name": "Canon - 251 Ink Cartridge - Magenta",
@@ -2301,9 +2301,9 @@
     "objectID": "3566034",
     "updatedAt": "2026-11-30T03:17:05.765Z",
     "lastChangeId": "8c2e7e63b5f2",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-02T17:20:09.512Z",
-    "salesChangeId": "7ba0d0e00797"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-03T21:25:58.968Z",
+    "salesChangeId": "f9083aa9ee76"
   },
   {
     "name": "JVC - Gumy Plus Earbud Headphones - Black",
@@ -2624,9 +2624,9 @@
     "objectID": "3362109",
     "updatedAt": "2026-12-02T17:20:09.512Z",
     "lastChangeId": "7ba0d0e00797",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-10-22T00:33:24.255Z",
-    "salesChangeId": "6e5dc16e984f"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-03T21:25:58.968Z",
+    "salesChangeId": "f9083aa9ee76"
   },
   {
     "name": "Intel® - Core™ i7-4790 3.6GHz Processor - Multi",
@@ -2672,7 +2672,7 @@
       "lvl3": "Video Games > Xbox One > Xbox One Accessories > Xbox One Controllers"
     },
     "type": "Xbx1 controllers",
-    "price": 51.21,
+    "price": 52.75,
     "price_range": "50 - 100",
     "image": "https://cdn-demo.algolia.com/bestbuy/4357801_sb.jpg",
     "url": "http://www.bestbuy.com/site/microsoft-xbox-one-limited-edition-halo-5-guardians-the-master-chief-wireless-controller-multi/4357801.p?id=1219736050741&skuId=4357801&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2680,11 +2680,11 @@
     "popularity": 3312,
     "rating": 4,
     "objectID": "4357801",
-    "updatedAt": "2026-11-23T02:26:21.187Z",
-    "lastChangeId": "dcde904680ab",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-12-01T10:35:58.738Z",
-    "salesChangeId": "75c027e422e7"
+    "updatedAt": "2026-12-03T21:25:58.968Z",
+    "lastChangeId": "f9083aa9ee76",
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-03T21:25:58.968Z",
+    "salesChangeId": "f9083aa9ee76"
   },
   {
     "name": "Frigidaire - Gallery 5.0 Cu. Ft. Self-Cleaning Freestanding Gas Convection Range - Stainless Steel",
@@ -2713,9 +2713,9 @@
     "objectID": "5012138",
     "updatedAt": "2026-11-30T03:17:05.765Z",
     "lastChangeId": "8c2e7e63b5f2",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-02T17:20:09.512Z",
-    "salesChangeId": "7ba0d0e00797"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-03T21:25:58.968Z",
+    "salesChangeId": "f9083aa9ee76"
   },
   {
     "name": "Sony - EX Series Earbud Headphones - Black",
@@ -2858,9 +2858,9 @@
     "objectID": "4826001",
     "updatedAt": "2026-11-29T02:56:01.682Z",
     "lastChangeId": "9e178f191737",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-02T17:20:09.512Z",
-    "salesChangeId": "7ba0d0e00797"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-03T21:25:58.968Z",
+    "salesChangeId": "f9083aa9ee76"
   },
   {
     "name": "FRANKLIN ELECTRONIC PUB - Merriam-Webster's Speaking Spanish-English Dictionary",

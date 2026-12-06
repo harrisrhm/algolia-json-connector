@@ -80,9 +80,9 @@
     "objectID": "4388600",
     "updatedAt": "2026-11-22T02:01:14.549Z",
     "lastChangeId": "54d0a8ffafdb",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-12-05T03:30:06.799Z",
-    "salesChangeId": "2678b9c0fb36"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-06T03:07:26.501Z",
+    "salesChangeId": "83acbae8b109"
   },
   {
     "name": "Pioneer Elite - 5-1/4\" 3-Way Bookshelf Speakers (Pair) - Black Ash Vinyl",
@@ -157,7 +157,7 @@
       "lvl1": "TV & Home Theater > TV Mounts"
     },
     "type": "Mht mount",
-    "price": 104.82,
+    "price": 101.3,
     "price_range": "100 - 200",
     "image": "https://cdn-demo.algolia.com/bestbuy/1565918_rb.jpg",
     "url": "http://www.bestbuy.com/site/chief-fit-fixed-tv-wall-mount-for-most-40-63-flat-panel-tvs-black/1565918.p?id=1218269423690&skuId=1565918&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -165,8 +165,8 @@
     "popularity": 8065,
     "rating": 5,
     "objectID": "1565918",
-    "updatedAt": "2026-11-22T02:01:14.549Z",
-    "lastChangeId": "54d0a8ffafdb",
+    "updatedAt": "2026-12-06T03:07:26.501Z",
+    "lastChangeId": "83acbae8b109",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-29T02:56:01.682Z",
     "salesChangeId": "9e178f191737"
@@ -410,7 +410,7 @@
       "lvl2": "Computers & Tablets > E-Readers & Accessories > E-Readers"
     },
     "type": "E reader hardware",
-    "price": 115.86,
+    "price": 116.92,
     "price_range": "100 - 200",
     "image": "https://cdn-demo.algolia.com/bestbuy/9439005_sb.jpg",
     "url": "http://www.bestbuy.com/site/amazon-kindle-paperwhite-black/9439005.p?id=1219703845563&skuId=9439005&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -418,8 +418,8 @@
     "popularity": 9838,
     "rating": 6,
     "objectID": "9439005",
-    "updatedAt": "2026-11-29T02:56:01.682Z",
-    "lastChangeId": "9e178f191737",
+    "updatedAt": "2026-12-06T03:07:26.501Z",
+    "lastChangeId": "83acbae8b109",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-22T02:01:14.549Z",
     "salesChangeId": "54d0a8ffafdb"
@@ -714,9 +714,9 @@
     "objectID": "1312503",
     "updatedAt": "2026-12-03T21:25:58.968Z",
     "lastChangeId": "f9083aa9ee76",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-05T03:30:06.799Z",
-    "salesChangeId": "2678b9c0fb36"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-06T03:07:26.501Z",
+    "salesChangeId": "83acbae8b109"
   },
   {
     "name": "IOGEAR - Bluetooth 4.0 USB Micro Adapter - Green",
@@ -1064,9 +1064,9 @@
     "objectID": "2515083",
     "updatedAt": "2026-12-02T17:20:09.512Z",
     "lastChangeId": "7ba0d0e00797",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-05T03:30:06.799Z",
-    "salesChangeId": "2678b9c0fb36"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-06T03:07:26.501Z",
+    "salesChangeId": "83acbae8b109"
   },
   {
     "name": "Microsoft - 1850 Wireless Mobile Mouse - Purple",
@@ -1294,9 +1294,9 @@
     "objectID": "8614908",
     "updatedAt": "2026-11-17T04:24:07.832Z",
     "lastChangeId": "21308b94d739",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-05T03:30:06.799Z",
-    "salesChangeId": "2678b9c0fb36"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-06T03:07:26.501Z",
+    "salesChangeId": "83acbae8b109"
   },
   {
     "name": "Samsung - 22.5 Cu. Ft. Counter-Depth French Door Refrigerator with Thru-the-Door Ice and Water - White",
@@ -1373,7 +1373,7 @@
       "lvl2": "Cell Phones > Cell Phone Accessories > Cell Phone Cases & Clips"
     },
     "type": "Trend cases",
-    "price": 9.82,
+    "price": 9.92,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/7220029_sb.jpg",
     "url": "http://www.bestbuy.com/site/nanette-lepore-case-for-samsung-galaxy-s-5-cell-phones-red/7220029.p?id=1219258060173&skuId=7220029&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1381,8 +1381,8 @@
     "popularity": 2895,
     "rating": 2,
     "objectID": "7220029",
-    "updatedAt": "2026-11-29T02:56:01.682Z",
-    "lastChangeId": "9e178f191737",
+    "updatedAt": "2026-12-06T03:07:26.501Z",
+    "lastChangeId": "83acbae8b109",
     "on_sale": false,
     "salesUpdatedAt": "2026-12-03T21:25:58.968Z",
     "salesChangeId": "f9083aa9ee76"
@@ -1431,7 +1431,7 @@
       "lvl2": "Computers & Tablets > Laptop Accessories > Laptop Bags & Cases"
     },
     "type": "So computer battery",
-    "price": 26.59,
+    "price": 28.09,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/1464143_sb.jpg",
     "url": "http://www.bestbuy.com/site/case-logic-neoprene-laptop-sleeve-black/1464143.p?id=1218261401323&skuId=1464143",
@@ -1439,8 +1439,8 @@
     "popularity": 8177,
     "rating": 3,
     "objectID": "1464143",
-    "updatedAt": "2026-12-03T21:25:58.968Z",
-    "lastChangeId": "f9083aa9ee76",
+    "updatedAt": "2026-12-06T03:07:26.501Z",
+    "lastChangeId": "83acbae8b109",
     "on_sale": false,
     "salesUpdatedAt": "2026-12-01T10:35:58.738Z",
     "salesChangeId": "75c027e422e7"
@@ -1893,7 +1893,7 @@
       "lvl2": "Computers & Tablets > iPad & Tablet Accessories > Cases"
     },
     "type": "Non ipad cases",
-    "price": 38.56,
+    "price": 36.28,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/4494104_sb.jpg",
     "url": "http://www.bestbuy.com/site/amazon-case-for-amazon-fire-hd-10-tablets-black/4494104.p?id=1219754442671&skuId=4494104&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1901,11 +1901,11 @@
     "popularity": 9861,
     "rating": 5,
     "objectID": "4494104",
-    "updatedAt": "2026-11-23T02:26:21.187Z",
-    "lastChangeId": "dcde904680ab",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-05T03:30:06.799Z",
-    "salesChangeId": "2678b9c0fb36"
+    "updatedAt": "2026-12-06T03:07:26.501Z",
+    "lastChangeId": "83acbae8b109",
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-06T03:07:26.501Z",
+    "salesChangeId": "83acbae8b109"
   },
   {
     "name": "Dynex™ - CAT5/5e RJ-45 In-Line Coupler",
@@ -2007,7 +2007,7 @@
       "lvl1": "Toys, Games & Drones > TV, Movie & Character Toys"
     },
     "type": "Novelty lic prod",
-    "price": 12.47,
+    "price": 13.44,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/4338620_sb.jpg",
     "url": "http://www.bestbuy.com/site/disney-star-wars-force-mens-t-shirt-extra-large-black/4338620.p?id=1219733824484&skuId=4338620&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2015,8 +2015,8 @@
     "popularity": 7558,
     "rating": 1,
     "objectID": "4338620",
-    "updatedAt": "2026-11-22T02:01:14.549Z",
-    "lastChangeId": "54d0a8ffafdb",
+    "updatedAt": "2026-12-06T03:07:26.501Z",
+    "lastChangeId": "83acbae8b109",
     "on_sale": false,
     "salesUpdatedAt": "2026-12-01T10:35:58.738Z",
     "salesChangeId": "75c027e422e7"
@@ -2032,7 +2032,7 @@
       "lvl0": "Best Buy Gift Cards"
     },
     "type": "Gc sales",
-    "price": 13.66,
+    "price": 12.89,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/6263962_sb.jpg",
     "url": "http://www.bestbuy.com/site/best-buy-gc-15-gift-card/6263962.p?id=1218725176123&skuId=6263962&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2040,8 +2040,8 @@
     "popularity": 8898,
     "rating": 4,
     "objectID": "6263962",
-    "updatedAt": "2026-12-05T03:30:06.799Z",
-    "lastChangeId": "2678b9c0fb36",
+    "updatedAt": "2026-12-06T03:07:26.501Z",
+    "lastChangeId": "83acbae8b109",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-17T04:24:07.832Z",
     "salesChangeId": "21308b94d739"
@@ -2156,9 +2156,9 @@
     "objectID": "7640131",
     "updatedAt": "2026-11-25T04:50:15.526Z",
     "lastChangeId": "dd0692948cbd",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-12-04T10:58:43.967Z",
-    "salesChangeId": "f843cfac54e0"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-06T03:07:26.501Z",
+    "salesChangeId": "83acbae8b109"
   },
   {
     "name": "Canon - 251 Ink Cartridge - Magenta",
@@ -2175,7 +2175,7 @@
       "lvl2": "Office & School Supplies > Printer Ink & Toner > Printer Ink"
     },
     "type": "Ink cartridges",
-    "price": 22.71,
+    "price": 24.18,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/7064405_sb.jpg",
     "url": "http://www.bestbuy.com/site/canon-251-ink-cartridge-magenta/7064405.p?id=1218828128953&skuId=7064405&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2183,8 +2183,8 @@
     "popularity": 8357,
     "rating": 2,
     "objectID": "7064405",
-    "updatedAt": "2026-11-13T02:30:13.224Z",
-    "lastChangeId": "dc4c64a9af72",
+    "updatedAt": "2026-12-06T03:07:26.501Z",
+    "lastChangeId": "83acbae8b109",
     "on_sale": false,
     "salesUpdatedAt": "2026-10-28T01:06:30.107Z",
     "salesChangeId": "0b8a205ef82d"
@@ -2270,9 +2270,9 @@
     "objectID": "2219025",
     "updatedAt": "2026-11-08T01:14:53.563Z",
     "lastChangeId": "64bde1c42b72",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-29T02:56:01.682Z",
-    "salesChangeId": "9e178f191737"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-06T03:07:26.501Z",
+    "salesChangeId": "83acbae8b109"
   },
   {
     "name": "HP - Laserjet Pro m252dw Wireless Color Printer - Gray",
@@ -2349,7 +2349,7 @@
       "lvl2": "Computers & Tablets > Tablets > iPad"
     },
     "type": "Apple wifi",
-    "price": 598.38,
+    "price": 624.31,
     "price_range": "500 - 2000",
     "image": "https://cdn-demo.algolia.com/bestbuy/3316013_sb.jpg",
     "url": "http://www.bestbuy.com/site/apple-ipad-air-2-wi-fi-128gb-silver/3316013.p?id=1219090216130&skuId=3316013&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2357,8 +2357,8 @@
     "popularity": 9689,
     "rating": 1,
     "objectID": "3316013",
-    "updatedAt": "2026-11-18T03:33:52.621Z",
-    "lastChangeId": "daafd373538c",
+    "updatedAt": "2026-12-06T03:07:26.501Z",
+    "lastChangeId": "83acbae8b109",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-18T03:33:52.621Z",
     "salesChangeId": "daafd373538c"
@@ -2506,9 +2506,9 @@
     "objectID": "7861118",
     "updatedAt": "2026-12-01T10:35:58.738Z",
     "lastChangeId": "75c027e422e7",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-05T03:30:06.799Z",
-    "salesChangeId": "2678b9c0fb36"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-06T03:07:26.501Z",
+    "salesChangeId": "83acbae8b109"
   },
   {
     "name": "Apple - iPhone® 6s Plus Leather Case - Black",
@@ -2568,9 +2568,9 @@
     "objectID": "3839052",
     "updatedAt": "2026-11-10T04:01:10.640Z",
     "lastChangeId": "3bea2dca9ed1",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-12-05T03:30:06.799Z",
-    "salesChangeId": "2678b9c0fb36"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-06T03:07:26.501Z",
+    "salesChangeId": "83acbae8b109"
   },
   {
     "name": "LG - 7.4 Cu. Ft. 8-Cycle Electric Dryer - White",
@@ -2763,7 +2763,7 @@
       "lvl3": "Cell Phones > Cell Phone Accessories > iPhone Accessories > iPhone Cases & Clips"
     },
     "type": "Trend cases",
-    "price": 1.37,
+    "price": 1.44,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/8615033_sb.jpg",
     "url": "http://www.bestbuy.com/site/dynex-case-for-apple-iphone-5s-gray/8615033.p?id=1219357509352&skuId=8615033&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2771,11 +2771,11 @@
     "popularity": 7417,
     "rating": 1,
     "objectID": "8615033",
-    "updatedAt": "2026-11-30T03:17:05.765Z",
-    "lastChangeId": "8c2e7e63b5f2",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-30T03:17:05.765Z",
-    "salesChangeId": "8c2e7e63b5f2"
+    "updatedAt": "2026-12-06T03:07:26.501Z",
+    "lastChangeId": "83acbae8b109",
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-06T03:07:26.501Z",
+    "salesChangeId": "83acbae8b109"
   },
   {
     "name": "DigiPower - High-Capacity Rechargeable Lithium-Ion Battery (2-Pack) - Black",

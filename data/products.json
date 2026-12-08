@@ -101,7 +101,7 @@
       "lvl3": "Audio > Home Audio > Speakers > Bookshelf Speakers"
     },
     "type": "Mht bookshelf spkrs",
-    "price": 1073.18,
+    "price": 1128.12,
     "price_range": "500 - 2000",
     "image": "https://cdn-demo.algolia.com/bestbuy/8672031_sb.jpg",
     "url": "http://www.bestbuy.com/site/pioneer-elite-5-1-4-3-way-bookshelf-speakers-pair-black-ash-vinyl/8672031.p?id=1219357510788&skuId=8672031&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -109,8 +109,8 @@
     "popularity": 2065,
     "rating": 1,
     "objectID": "8672031",
-    "updatedAt": "2026-12-07T03:14:41.377Z",
-    "lastChangeId": "067c99cb798d",
+    "updatedAt": "2026-12-08T07:31:01.776Z",
+    "lastChangeId": "bc31214d32b2",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-28T03:48:37.828Z",
     "salesChangeId": "3be0b5783747"
@@ -273,7 +273,7 @@
       "lvl3": "Cameras & Camcorders > Digital Camera Accessories > Camera Batteries & Power > Camera Cables"
     },
     "type": "Misc camera acces",
-    "price": 30.76,
+    "price": 28.62,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/6405117_sb.jpg",
     "url": "http://www.bestbuy.com/site/insignia-6-mini-micro-hdmi-cable-black/6405117.p?id=1219215993751&skuId=6405117&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -281,11 +281,11 @@
     "popularity": 5560,
     "rating": 5,
     "objectID": "6405117",
-    "updatedAt": "2026-12-03T21:25:58.968Z",
-    "lastChangeId": "f9083aa9ee76",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-07T03:14:41.377Z",
-    "salesChangeId": "067c99cb798d"
+    "updatedAt": "2026-12-08T07:31:01.776Z",
+    "lastChangeId": "bc31214d32b2",
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-08T07:31:01.776Z",
+    "salesChangeId": "bc31214d32b2"
   },
   {
     "name": "Apple - iPhone 6 Plus 64GB - Space Gray (Verizon Wireless)",
@@ -310,9 +310,9 @@
     "objectID": "7642139",
     "updatedAt": "2026-12-05T03:30:06.799Z",
     "lastChangeId": "2678b9c0fb36",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-23T02:26:21.187Z",
-    "salesChangeId": "dcde904680ab"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-08T07:31:01.776Z",
+    "salesChangeId": "bc31214d32b2"
   },
   {
     "name": "Insignia™ - Ceramic Tower Heater - Black",
@@ -381,7 +381,7 @@
       "lvl2": "Wearable Technology > Apple Watch > Apple Watch Sport"
     },
     "type": "Apple watch",
-    "price": 446.92,
+    "price": 467.58,
     "price_range": "200 - 500",
     "image": "https://cdn-demo.algolia.com/bestbuy/4274600_rb.jpg",
     "url": "http://www.bestbuy.com/site/apple-apple-watch-sport-38mm-space-gray-aluminum-case-space-gray-sports-band/4274600.p?id=1219733910649&skuId=4274600&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -389,8 +389,8 @@
     "popularity": 9716,
     "rating": 1,
     "objectID": "4274600",
-    "updatedAt": "2026-11-21T03:03:33.759Z",
-    "lastChangeId": "9aa3e1dd9431",
+    "updatedAt": "2026-12-08T07:31:01.776Z",
+    "lastChangeId": "bc31214d32b2",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-11T01:48:22.939Z",
     "salesChangeId": "e3179d78e146"
@@ -627,9 +627,9 @@
     "objectID": "7046436",
     "updatedAt": "2026-12-05T03:30:06.799Z",
     "lastChangeId": "2678b9c0fb36",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-19T03:06:44.886Z",
-    "salesChangeId": "60448c06f4c9"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-08T07:31:01.776Z",
+    "salesChangeId": "bc31214d32b2"
   },
   {
     "name": "kate spade new york - Laventura Hybrid Hard Shell Case for Apple® iPhone® 5 and 5s - Red/Navy/Blush",
@@ -743,9 +743,9 @@
     "objectID": "5559535",
     "updatedAt": "2026-12-04T10:58:43.967Z",
     "lastChangeId": "f843cfac54e0",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-30T03:17:05.765Z",
-    "salesChangeId": "8c2e7e63b5f2"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-08T07:31:01.776Z",
+    "salesChangeId": "bc31214d32b2"
   },
   {
     "name": "Canon - PowerShot SX710 HS 20.3-Megapixel Digital Camera - Red",
@@ -791,7 +791,7 @@
       "lvl1": "Cell Phones > Cell Phone Accessories"
     },
     "type": "Chargers",
-    "price": 23.67,
+    "price": 23.14,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/5689209_sb.jpg",
     "url": "http://www.bestbuy.com/site/insignia-30-pin-wall-charger-for-select-apple-devices/5689209.p?id=1219148349635&skuId=5689209&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -799,8 +799,8 @@
     "popularity": 5633,
     "rating": 6,
     "objectID": "5689209",
-    "updatedAt": "2026-11-26T04:03:10.618Z",
-    "lastChangeId": "6c073a706545",
+    "updatedAt": "2026-12-08T07:31:01.776Z",
+    "lastChangeId": "bc31214d32b2",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-28T03:48:37.828Z",
     "salesChangeId": "3be0b5783747"
@@ -1002,9 +1002,9 @@
     "objectID": "3522002",
     "updatedAt": "2026-11-27T04:01:16.458Z",
     "lastChangeId": "1c71e7d362d8",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-07T03:14:41.377Z",
-    "salesChangeId": "067c99cb798d"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-08T07:31:01.776Z",
+    "salesChangeId": "bc31214d32b2"
   },
   {
     "name": "Mr. Coffee - 12-Cup Coffeemaker - Black/Red",
@@ -1168,7 +1168,7 @@
       "lvl1": "Appliances > Small Kitchen Appliances"
     },
     "type": "So slow cooker",
-    "price": 52.29,
+    "price": 52.66,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/1857649_rb.jpg",
     "url": "http://www.bestbuy.com/site/elite-platinum-8-1-2-quart-slow-cooker-stainless-steel/1857649.p?id=1219066200149&skuId=1857649",
@@ -1176,8 +1176,8 @@
     "popularity": 7210,
     "rating": 4,
     "objectID": "1857649",
-    "updatedAt": "2026-12-01T10:35:58.738Z",
-    "lastChangeId": "75c027e422e7",
+    "updatedAt": "2026-12-08T07:31:01.776Z",
+    "lastChangeId": "bc31214d32b2",
     "on_sale": false,
     "salesUpdatedAt": "2026-10-29T01:41:24.963Z",
     "salesChangeId": "c6450f197761"
@@ -1557,9 +1557,9 @@
     "objectID": "7441404",
     "updatedAt": "2026-11-14T02:10:24.903Z",
     "lastChangeId": "819489744f4a",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-10T04:01:10.640Z",
-    "salesChangeId": "3bea2dca9ed1"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-08T07:31:01.776Z",
+    "salesChangeId": "bc31214d32b2"
   },
   {
     "name": "NVIDIA - SHIELD Wireless Controller - Black",
@@ -1617,9 +1617,9 @@
     "objectID": "5344025",
     "updatedAt": "2026-12-07T03:14:41.377Z",
     "lastChangeId": "067c99cb798d",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-07T03:14:41.377Z",
-    "salesChangeId": "067c99cb798d"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-08T07:31:01.776Z",
+    "salesChangeId": "bc31214d32b2"
   },
   {
     "name": "Apple - iPad Air 2 Wi-Fi16GB - Silver",
@@ -1700,9 +1700,9 @@
     "objectID": "7841289",
     "updatedAt": "2026-12-04T10:58:43.967Z",
     "lastChangeId": "f843cfac54e0",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-12-01T10:35:58.738Z",
-    "salesChangeId": "75c027e422e7"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-08T07:31:01.776Z",
+    "salesChangeId": "bc31214d32b2"
   },
   {
     "name": "KitchenAid - Artisan Series Tilt-Head Stand Mixer - Green Apple",
@@ -1864,7 +1864,7 @@
       "lvl2": "Computers & Tablets > Tablets > All Tablets"
     },
     "type": "Samsung wifi",
-    "price": 123.03,
+    "price": 117.8,
     "price_range": "100 - 200",
     "image": "https://cdn-demo.algolia.com/bestbuy/5420045_sb.jpg",
     "url": "http://www.bestbuy.com/site/samsung-galaxy-tab-4-7-8gb-black/5420045.p?id=1219127073673&skuId=5420045&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1872,8 +1872,8 @@
     "popularity": 1031,
     "rating": 1,
     "objectID": "5420045",
-    "updatedAt": "2026-12-01T10:35:58.738Z",
-    "lastChangeId": "75c027e422e7",
+    "updatedAt": "2026-12-08T07:31:01.776Z",
+    "lastChangeId": "bc31214d32b2",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-24T05:51:38.895Z",
     "salesChangeId": "aec34001adda"
@@ -1930,9 +1930,9 @@
     "objectID": "5917635",
     "updatedAt": "2026-11-21T03:03:33.759Z",
     "lastChangeId": "9aa3e1dd9431",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-07T03:14:41.377Z",
-    "salesChangeId": "067c99cb798d"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-08T07:31:01.776Z",
+    "salesChangeId": "bc31214d32b2"
   },
   {
     "name": "GoPole - Evo - 14-24\" Floating Extension Pole",
@@ -2119,7 +2119,7 @@
       "lvl2": "TV & Home Theater > Speaker Stands & Mounts > Speaker Stands"
     },
     "type": "Mht floor speakers",
-    "price": 180.59,
+    "price": 167.95,
     "price_range": "100 - 200",
     "image": "https://cdn-demo.algolia.com/bestbuy/1197018_sb.jpg",
     "url": "http://www.bestbuy.com/site/bowers-wilkins-stav-24-s2-speaker-stands-pair-black/1197018.p?id=1219478144520&skuId=1197018&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2127,8 +2127,8 @@
     "popularity": 8537,
     "rating": 1,
     "objectID": "1197018",
-    "updatedAt": "2026-12-01T10:35:58.738Z",
-    "lastChangeId": "75c027e422e7",
+    "updatedAt": "2026-12-08T07:31:01.776Z",
+    "lastChangeId": "bc31214d32b2",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-07T01:45:00.607Z",
     "salesChangeId": "4803a4216ddf"
@@ -2202,7 +2202,7 @@
       "lvl1": "Computers & Tablets > Monitor & Video Cables"
     },
     "type": "Cables/connectors",
-    "price": 7.94,
+    "price": 8.5,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/7960986_sb.jpg",
     "url": "http://www.bestbuy.com/site/dynex-dvi-to-vga-adapter/7960986.p?id=1153336299169&skuId=7960986&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2210,8 +2210,8 @@
     "popularity": 7339,
     "rating": 3,
     "objectID": "7960986",
-    "updatedAt": "2026-11-28T03:48:37.828Z",
-    "lastChangeId": "3be0b5783747",
+    "updatedAt": "2026-12-08T07:31:01.776Z",
+    "lastChangeId": "bc31214d32b2",
     "on_sale": false,
     "salesUpdatedAt": "2026-10-22T00:33:24.255Z",
     "salesChangeId": "6e5dc16e984f"
@@ -2436,7 +2436,7 @@
       "lvl1": "Appliances > Upright Vacuums"
     },
     "type": "So upright vacuum",
-    "price": 421.8,
+    "price": 415.52,
     "price_range": "200 - 500",
     "image": "https://cdn-demo.algolia.com/bestbuy/8773393_rb.jpg",
     "url": "http://www.bestbuy.com/site/hoover-windtunnel-anniversary-edition-hepa-upright-vacuum-blue/8773393.p?id=1204331806923&skuId=8773393",
@@ -2444,8 +2444,8 @@
     "popularity": 6183,
     "rating": 2,
     "objectID": "8773393",
-    "updatedAt": "2026-12-02T17:20:09.512Z",
-    "lastChangeId": "7ba0d0e00797",
+    "updatedAt": "2026-12-08T07:31:01.776Z",
+    "lastChangeId": "bc31214d32b2",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-23T02:26:21.187Z",
     "salesChangeId": "dcde904680ab"
@@ -2773,9 +2773,9 @@
     "objectID": "8615033",
     "updatedAt": "2026-12-06T03:07:26.501Z",
     "lastChangeId": "83acbae8b109",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-06T03:07:26.501Z",
-    "salesChangeId": "83acbae8b109"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-08T07:31:01.776Z",
+    "salesChangeId": "bc31214d32b2"
   },
   {
     "name": "DigiPower - High-Capacity Rechargeable Lithium-Ion Battery (2-Pack) - Black",
@@ -2848,7 +2848,7 @@
       "lvl1": "Audio > Home Audio"
     },
     "type": "Mht bookshelf spkrs",
-    "price": 391.35,
+    "price": 363.58,
     "price_range": "500 - 2000",
     "image": "https://cdn-demo.algolia.com/bestbuy/4826001_rb.jpg",
     "url": "http://www.bestbuy.com/site/bowers-wilkins-600-series-686-s2-5-2-way-bookshelf-loudspeakers-pair-black/4826001.p?id=1219103679555&skuId=4826001&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2856,8 +2856,8 @@
     "popularity": 8555,
     "rating": 4,
     "objectID": "4826001",
-    "updatedAt": "2026-12-04T10:58:43.967Z",
-    "lastChangeId": "f843cfac54e0",
+    "updatedAt": "2026-12-08T07:31:01.776Z",
+    "lastChangeId": "bc31214d32b2",
     "on_sale": false,
     "salesUpdatedAt": "2026-12-03T21:25:58.968Z",
     "salesChangeId": "f9083aa9ee76"

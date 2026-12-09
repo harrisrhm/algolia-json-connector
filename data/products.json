@@ -45,7 +45,7 @@
       "lvl3": "Audio > Home Audio > Speakers > Floor Speakers"
     },
     "type": "So speakers",
-    "price": 375.82,
+    "price": 340.07,
     "price_range": "200 - 500",
     "image": "https://cdn-demo.algolia.com/bestbuy/9679052_sb.jpg",
     "url": "http://www.bestbuy.com/site/polk-audio-tsx-series-tri-6-1-2-floorstanding-loudspeaker-each-cherry/9679052.p?id=1219034548099&skuId=9679052",
@@ -53,8 +53,8 @@
     "popularity": 1746,
     "rating": 6,
     "objectID": "9679052",
-    "updatedAt": "2026-11-30T03:17:05.765Z",
-    "lastChangeId": "8c2e7e63b5f2",
+    "updatedAt": "2026-12-09T06:33:39.442Z",
+    "lastChangeId": "3b9113d36040",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-10T04:01:10.640Z",
     "salesChangeId": "3bea2dca9ed1"
@@ -310,9 +310,9 @@
     "objectID": "7642139",
     "updatedAt": "2026-12-05T03:30:06.799Z",
     "lastChangeId": "2678b9c0fb36",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-08T07:31:01.776Z",
-    "salesChangeId": "bc31214d32b2"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-09T06:33:39.442Z",
+    "salesChangeId": "3b9113d36040"
   },
   {
     "name": "Insignia™ - Ceramic Tower Heater - Black",
@@ -327,7 +327,7 @@
       "lvl1": "Appliances > Heaters"
     },
     "type": "Portable heaters",
-    "price": 69.77,
+    "price": 63.8,
     "price_range": "50 - 100",
     "image": "https://cdn-demo.algolia.com/bestbuy/6322113_sb.jpg",
     "url": "http://www.bestbuy.com/site/insignia-ceramic-tower-heater-black/6322113.p?id=1219661895927&skuId=6322113&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -335,8 +335,8 @@
     "popularity": 5437,
     "rating": 4,
     "objectID": "6322113",
-    "updatedAt": "2026-11-15T01:42:39.241Z",
-    "lastChangeId": "f2dd9cdaaea7",
+    "updatedAt": "2026-12-09T06:33:39.442Z",
+    "lastChangeId": "3b9113d36040",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-27T04:01:16.458Z",
     "salesChangeId": "1c71e7d362d8"
@@ -439,7 +439,7 @@
       "lvl2": "Appliances > Refrigerators > All Refrigerators"
     },
     "type": "French door refrig",
-    "price": 2486.36,
+    "price": 2550.01,
     "price_range": "> 2000",
     "image": "https://cdn-demo.algolia.com/bestbuy/8391062_sb.jpg",
     "url": "http://www.bestbuy.com/site/samsung-22-6-cu-ft-counter-depth-4-door-french-door-refrigerator-with-thru-the-door-ice-and-water-stainless-steel/8391062.p?id=1218874431179&skuId=8391062&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -447,8 +447,8 @@
     "popularity": 1378,
     "rating": 4,
     "objectID": "8391062",
-    "updatedAt": "2026-11-30T03:17:05.765Z",
-    "lastChangeId": "8c2e7e63b5f2",
+    "updatedAt": "2026-12-09T06:33:39.442Z",
+    "lastChangeId": "3b9113d36040",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-13T02:30:13.224Z",
     "salesChangeId": "dc4c64a9af72"
@@ -468,7 +468,7 @@
       "lvl2": "TV & Home Theater > TVs > All Flat-Panel TVs"
     },
     "type": "Small lcd",
-    "price": 128.74,
+    "price": 134.48,
     "price_range": "100 - 200",
     "image": "https://cdn-demo.algolia.com/bestbuy/9105014_sb.jpg",
     "url": "http://www.bestbuy.com/site/lg-24-class-23-5-8-diag--led-720p-hdtv-black/9105014.p?id=1219398147335&skuId=9105014&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -476,8 +476,8 @@
     "popularity": 4270,
     "rating": 3,
     "objectID": "9105014",
-    "updatedAt": "2026-11-22T02:01:14.549Z",
-    "lastChangeId": "54d0a8ffafdb",
+    "updatedAt": "2026-12-09T06:33:39.442Z",
+    "lastChangeId": "3b9113d36040",
     "on_sale": false,
     "salesUpdatedAt": "2026-12-05T03:30:06.799Z",
     "salesChangeId": "2678b9c0fb36"
@@ -627,9 +627,9 @@
     "objectID": "7046436",
     "updatedAt": "2026-12-05T03:30:06.799Z",
     "lastChangeId": "2678b9c0fb36",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-08T07:31:01.776Z",
-    "salesChangeId": "bc31214d32b2"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-09T06:33:39.442Z",
+    "salesChangeId": "3b9113d36040"
   },
   {
     "name": "kate spade new york - Laventura Hybrid Hard Shell Case for Apple® iPhone® 5 and 5s - Red/Navy/Blush",
@@ -743,9 +743,9 @@
     "objectID": "5559535",
     "updatedAt": "2026-12-04T10:58:43.967Z",
     "lastChangeId": "f843cfac54e0",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-08T07:31:01.776Z",
-    "salesChangeId": "bc31214d32b2"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-09T06:33:39.442Z",
+    "salesChangeId": "3b9113d36040"
   },
   {
     "name": "Canon - PowerShot SX710 HS 20.3-Megapixel Digital Camera - Red",
@@ -942,9 +942,9 @@
     "objectID": "7880068",
     "updatedAt": "2026-12-02T17:20:09.512Z",
     "lastChangeId": "7ba0d0e00797",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-28T03:48:37.828Z",
-    "salesChangeId": "3be0b5783747"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-09T06:33:39.442Z",
+    "salesChangeId": "3b9113d36040"
   },
   {
     "name": "Energizer - A23 Silver Oxide Batteries (2-Pack) - Silver",
@@ -1557,9 +1557,9 @@
     "objectID": "7441404",
     "updatedAt": "2026-11-14T02:10:24.903Z",
     "lastChangeId": "819489744f4a",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-08T07:31:01.776Z",
-    "salesChangeId": "bc31214d32b2"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-09T06:33:39.442Z",
+    "salesChangeId": "3b9113d36040"
   },
   {
     "name": "NVIDIA - SHIELD Wireless Controller - Black",
@@ -1578,7 +1578,7 @@
       "lvl3": "Video Games > Video Game Accessories > PC Gaming Controllers > Game Pads"
     },
     "type": "Gaming controllers",
-    "price": 55.69,
+    "price": 51.25,
     "price_range": "50 - 100",
     "image": "https://cdn-demo.algolia.com/bestbuy/8077023_sb.jpg",
     "url": "http://www.bestbuy.com/site/nvidia-shield-wireless-controller-black/8077023.p?id=1219309057521&skuId=8077023&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1586,8 +1586,8 @@
     "popularity": 2592,
     "rating": 2,
     "objectID": "8077023",
-    "updatedAt": "2026-12-03T21:25:58.968Z",
-    "lastChangeId": "f9083aa9ee76",
+    "updatedAt": "2026-12-09T06:33:39.442Z",
+    "lastChangeId": "3b9113d36040",
     "on_sale": false,
     "salesUpdatedAt": "2026-10-24T00:26:09.755Z",
     "salesChangeId": "a10d0846e308"
@@ -1636,7 +1636,7 @@
       "lvl2": "Computers & Tablets > Tablets > iPad"
     },
     "type": "Apple wifi",
-    "price": 486.12,
+    "price": 532.55,
     "price_range": "200 - 500",
     "image": "https://cdn-demo.algolia.com/bestbuy/2881022_sb.jpg",
     "url": "http://www.bestbuy.com/site/apple-ipad-air-2-wi-fi16gb-silver/2881022.p?id=1219084308979&skuId=2881022&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1644,8 +1644,8 @@
     "popularity": 9682,
     "rating": 4,
     "objectID": "2881022",
-    "updatedAt": "2026-12-03T21:25:58.968Z",
-    "lastChangeId": "f9083aa9ee76",
+    "updatedAt": "2026-12-09T06:33:39.442Z",
+    "lastChangeId": "3b9113d36040",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-15T01:42:39.241Z",
     "salesChangeId": "f2dd9cdaaea7"
@@ -1758,9 +1758,9 @@
     "objectID": "3898152",
     "updatedAt": "2026-12-05T03:30:06.799Z",
     "lastChangeId": "2678b9c0fb36",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-23T02:26:21.187Z",
-    "salesChangeId": "dcde904680ab"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-09T06:33:39.442Z",
+    "salesChangeId": "3b9113d36040"
   },
   {
     "name": "Rocketfish™ - 12' RG6 In-Wall Indoor/Outdoor Coaxial A/V Cable - Black",
@@ -1787,9 +1787,9 @@
     "objectID": "6608007",
     "updatedAt": "2026-12-05T03:30:06.799Z",
     "lastChangeId": "2678b9c0fb36",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-12-04T10:58:43.967Z",
-    "salesChangeId": "f843cfac54e0"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-09T06:33:39.442Z",
+    "salesChangeId": "3b9113d36040"
   },
   {
     "name": "mophie - Juice Pack External Battery Case for Samsung Galaxy S6 edge Cell Phones - Black",
@@ -1980,7 +1980,7 @@
       "lvl2": "Appliances > Small Kitchen Appliances > Blenders & Juicers"
     },
     "type": "Blenders",
-    "price": 26.89,
+    "price": 27.21,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/7652364_rb.jpg",
     "url": "http://www.bestbuy.com/site/oster-10-speed-blender-white/7652364.p?id=1134701146650&skuId=7652364&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1988,8 +1988,8 @@
     "popularity": 2512,
     "rating": 4,
     "objectID": "7652364",
-    "updatedAt": "2026-11-26T04:03:10.618Z",
-    "lastChangeId": "6c073a706545",
+    "updatedAt": "2026-12-09T06:33:39.442Z",
+    "lastChangeId": "3b9113d36040",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-01T00:54:18.887Z",
     "salesChangeId": "ae8e637ae8a4"
@@ -2007,7 +2007,7 @@
       "lvl1": "Toys, Games & Drones > TV, Movie & Character Toys"
     },
     "type": "Novelty lic prod",
-    "price": 13.44,
+    "price": 14.54,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/4338620_sb.jpg",
     "url": "http://www.bestbuy.com/site/disney-star-wars-force-mens-t-shirt-extra-large-black/4338620.p?id=1219733824484&skuId=4338620&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2015,8 +2015,8 @@
     "popularity": 7558,
     "rating": 1,
     "objectID": "4338620",
-    "updatedAt": "2026-12-06T03:07:26.501Z",
-    "lastChangeId": "83acbae8b109",
+    "updatedAt": "2026-12-09T06:33:39.442Z",
+    "lastChangeId": "3b9113d36040",
     "on_sale": false,
     "salesUpdatedAt": "2026-12-01T10:35:58.738Z",
     "salesChangeId": "75c027e422e7"
@@ -2330,9 +2330,9 @@
     "objectID": "6292548",
     "updatedAt": "2026-12-07T03:14:41.377Z",
     "lastChangeId": "067c99cb798d",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-11T01:48:22.939Z",
-    "salesChangeId": "e3179d78e146"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-09T06:33:39.442Z",
+    "salesChangeId": "3b9113d36040"
   },
   {
     "name": "Apple - iPad Air 2 Wi-Fi 128GB - Silver",
@@ -2614,7 +2614,7 @@
       "lvl0": "Health, Fitness & Beauty"
     },
     "type": "Monitoring devices",
-    "price": 94.46,
+    "price": 87.55,
     "price_range": "50 - 100",
     "image": "https://cdn-demo.algolia.com/bestbuy/3362109_sb.jpg",
     "url": "http://www.bestbuy.com/site/garmin-vvofit-2-activity-tracker-white/3362109.p?id=1219579640343&skuId=3362109&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2622,8 +2622,8 @@
     "popularity": 6644,
     "rating": 3,
     "objectID": "3362109",
-    "updatedAt": "2026-12-02T17:20:09.512Z",
-    "lastChangeId": "7ba0d0e00797",
+    "updatedAt": "2026-12-09T06:33:39.442Z",
+    "lastChangeId": "3b9113d36040",
     "on_sale": false,
     "salesUpdatedAt": "2026-12-04T10:58:43.967Z",
     "salesChangeId": "f843cfac54e0"
@@ -2672,7 +2672,7 @@
       "lvl3": "Video Games > Xbox One > Xbox One Accessories > Xbox One Controllers"
     },
     "type": "Xbx1 controllers",
-    "price": 52.75,
+    "price": 57.62,
     "price_range": "50 - 100",
     "image": "https://cdn-demo.algolia.com/bestbuy/4357801_sb.jpg",
     "url": "http://www.bestbuy.com/site/microsoft-xbox-one-limited-edition-halo-5-guardians-the-master-chief-wireless-controller-multi/4357801.p?id=1219736050741&skuId=4357801&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2680,8 +2680,8 @@
     "popularity": 3312,
     "rating": 4,
     "objectID": "4357801",
-    "updatedAt": "2026-12-03T21:25:58.968Z",
-    "lastChangeId": "f9083aa9ee76",
+    "updatedAt": "2026-12-09T06:33:39.442Z",
+    "lastChangeId": "3b9113d36040",
     "on_sale": false,
     "salesUpdatedAt": "2026-12-04T10:58:43.967Z",
     "salesChangeId": "f843cfac54e0"

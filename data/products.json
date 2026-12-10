@@ -111,9 +111,9 @@
     "objectID": "8672031",
     "updatedAt": "2026-12-08T07:31:01.776Z",
     "lastChangeId": "bc31214d32b2",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-28T03:48:37.828Z",
-    "salesChangeId": "3be0b5783747"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-10T10:16:38.909Z",
+    "salesChangeId": "4219f009e1a3"
   },
   {
     "name": "HP - 933 Ink Cartridge - Yellow",
@@ -588,7 +588,7 @@
       "lvl3": "Computers & Tablets > Mice & Keyboards > Mice > Wireless & Bluetooth Mice"
     },
     "type": "Mice",
-    "price": 52.66,
+    "price": 55.49,
     "price_range": "50 - 100",
     "image": "https://cdn-demo.algolia.com/bestbuy/1775023_sb.jpg",
     "url": "http://www.bestbuy.com/site/microsoft-arc-touch-bluetooth-wireless-mouse-gray/1775023.p?id=1219509536232&skuId=1775023&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -596,8 +596,8 @@
     "popularity": 3398,
     "rating": 5,
     "objectID": "1775023",
-    "updatedAt": "2026-11-16T01:47:29.197Z",
-    "lastChangeId": "bee261332b74",
+    "updatedAt": "2026-12-10T10:16:38.909Z",
+    "lastChangeId": "4219f009e1a3",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-05T02:09:57.347Z",
     "salesChangeId": "088d9b412b17"
@@ -764,7 +764,7 @@
       "lvl3": "Cameras & Camcorders > Digital Cameras > Point & Shoot Cameras > All Point & Shoot Cameras"
     },
     "type": "Digital cameras",
-    "price": 239.55,
+    "price": 239.76,
     "price_range": "200 - 500",
     "image": "https://cdn-demo.algolia.com/bestbuy/3651143_sb.jpg",
     "url": "http://www.bestbuy.com/site/canon-powershot-sx710-hs-20-3-megapixel-digital-camera-red/3651143.p?id=1219593475161&skuId=3651143&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -772,8 +772,8 @@
     "popularity": 8219,
     "rating": 1,
     "objectID": "3651143",
-    "updatedAt": "2026-12-05T03:30:06.799Z",
-    "lastChangeId": "2678b9c0fb36",
+    "updatedAt": "2026-12-10T10:16:38.909Z",
+    "lastChangeId": "4219f009e1a3",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-15T01:42:39.241Z",
     "salesChangeId": "f2dd9cdaaea7"
@@ -820,7 +820,7 @@
       "lvl2": "Cameras & Camcorders > Digital Camera Accessories > Filters & Accessories"
     },
     "type": "Misc camera acces",
-    "price": 23.79,
+    "price": 24.63,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/3290125_rb.jpg",
     "url": "http://www.bestbuy.com/site/bower-52mm-lens-filter-kit-clear-gray-black/3290125.p?id=1218391166671&skuId=3290125&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -828,8 +828,8 @@
     "popularity": 8583,
     "rating": 1,
     "objectID": "3290125",
-    "updatedAt": "2026-12-04T10:58:43.967Z",
-    "lastChangeId": "f843cfac54e0",
+    "updatedAt": "2026-12-10T10:16:38.909Z",
+    "lastChangeId": "4219f009e1a3",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-12T02:47:45.859Z",
     "salesChangeId": "f6717a2d23fc"
@@ -942,9 +942,9 @@
     "objectID": "7880068",
     "updatedAt": "2026-12-02T17:20:09.512Z",
     "lastChangeId": "7ba0d0e00797",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-09T06:33:39.442Z",
-    "salesChangeId": "3b9113d36040"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-10T10:16:38.909Z",
+    "salesChangeId": "4219f009e1a3"
   },
   {
     "name": "Energizer - A23 Silver Oxide Batteries (2-Pack) - Silver",
@@ -1255,7 +1255,7 @@
       "lvl2": "Office & School Supplies > Printer Ink & Toner > Printer Ink"
     },
     "type": "Ink cartridges",
-    "price": 9.85,
+    "price": 9.11,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/8780866_sb.jpg",
     "url": "http://www.bestbuy.com/site/canon-35-ink-cartridge-black/8780866.p?id=1204332501685&skuId=8780866&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1263,8 +1263,8 @@
     "popularity": 8353,
     "rating": 3,
     "objectID": "8780866",
-    "updatedAt": "2026-12-07T03:14:41.377Z",
-    "lastChangeId": "067c99cb798d",
+    "updatedAt": "2026-12-10T10:16:38.909Z",
+    "lastChangeId": "4219f009e1a3",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-07T01:45:00.607Z",
     "salesChangeId": "4803a4216ddf"
@@ -1412,9 +1412,9 @@
     "objectID": "1257958",
     "updatedAt": "2026-12-07T03:14:41.377Z",
     "lastChangeId": "067c99cb798d",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-14T02:10:24.903Z",
-    "salesChangeId": "819489744f4a"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-10T10:16:38.909Z",
+    "salesChangeId": "4219f009e1a3"
   },
   {
     "name": "Case Logic - Neoprene Laptop Sleeve - Black",
@@ -1547,7 +1547,7 @@
       "lvl2": "Computers & Tablets > Fans, Heatsinks & Cooling > Case Fans"
     },
     "type": "Pc components",
-    "price": 7.8,
+    "price": 7.14,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/7441404_rb.jpg",
     "url": "http://www.bestbuy.com/site/antec-tricool-80mm-led-cpu-cooling-fan-clear/7441404.p?id=1124432780820&skuId=7441404&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1555,8 +1555,8 @@
     "popularity": 9789,
     "rating": 3,
     "objectID": "7441404",
-    "updatedAt": "2026-11-14T02:10:24.903Z",
-    "lastChangeId": "819489744f4a",
+    "updatedAt": "2026-12-10T10:16:38.909Z",
+    "lastChangeId": "4219f009e1a3",
     "on_sale": false,
     "salesUpdatedAt": "2026-12-09T06:33:39.442Z",
     "salesChangeId": "3b9113d36040"
@@ -1607,7 +1607,7 @@
       "lvl2": "Cell Phones > Cell Phone Accessories > Cell Phone Cases & Clips"
     },
     "type": "Slim cases",
-    "price": 12.88,
+    "price": 13.84,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/5344025_sb.jpg",
     "url": "http://www.bestbuy.com/site/insignia-frosted-case-for-samsung-galaxy-s-5-cell-phones-clear-pink/5344025.p?id=1219122440390&skuId=5344025&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1615,8 +1615,8 @@
     "popularity": 5386,
     "rating": 6,
     "objectID": "5344025",
-    "updatedAt": "2026-12-07T03:14:41.377Z",
-    "lastChangeId": "067c99cb798d",
+    "updatedAt": "2026-12-10T10:16:38.909Z",
+    "lastChangeId": "4219f009e1a3",
     "on_sale": false,
     "salesUpdatedAt": "2026-12-08T07:31:01.776Z",
     "salesChangeId": "bc31214d32b2"
@@ -1663,7 +1663,7 @@
       "lvl1": "TV & Home Theater > TV Antennas"
     },
     "type": "Ht antennas",
-    "price": 136.81,
+    "price": 130.05,
     "price_range": "50 - 100",
     "image": "https://cdn-demo.algolia.com/bestbuy/6847298_sb.jpg",
     "url": "http://www.bestbuy.com/site/antennas-direct-clearstream-2v-long-range-hdtv-antenna-black-silver/6847298.p?id=1218809260470&skuId=6847298&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1671,8 +1671,8 @@
     "popularity": 9788,
     "rating": 4,
     "objectID": "6847298",
-    "updatedAt": "2026-12-03T21:25:58.968Z",
-    "lastChangeId": "f9083aa9ee76",
+    "updatedAt": "2026-12-10T10:16:38.909Z",
+    "lastChangeId": "4219f009e1a3",
     "on_sale": false,
     "salesUpdatedAt": "2026-11-26T04:03:10.618Z",
     "salesChangeId": "6c073a706545"
@@ -1748,7 +1748,7 @@
       "lvl2": "TV & Home Theater > CD & DVD Media Storage > Portable CD & DVD Storage"
     },
     "type": "Media storage",
-    "price": 29.18,
+    "price": 27.36,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/3898152_rb.jpg",
     "url": "http://www.bestbuy.com/site/case-logic-80-disc-koskin-dvd-album/3898152.p?id=1051826146254&skuId=3898152&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1756,11 +1756,11 @@
     "popularity": 8193,
     "rating": 2,
     "objectID": "3898152",
-    "updatedAt": "2026-12-05T03:30:06.799Z",
-    "lastChangeId": "2678b9c0fb36",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-09T06:33:39.442Z",
-    "salesChangeId": "3b9113d36040"
+    "updatedAt": "2026-12-10T10:16:38.909Z",
+    "lastChangeId": "4219f009e1a3",
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-10T10:16:38.909Z",
+    "salesChangeId": "4219f009e1a3"
   },
   {
     "name": "Rocketfish™ - 12' RG6 In-Wall Indoor/Outdoor Coaxial A/V Cable - Black",
@@ -1787,9 +1787,9 @@
     "objectID": "6608007",
     "updatedAt": "2026-12-05T03:30:06.799Z",
     "lastChangeId": "2678b9c0fb36",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-09T06:33:39.442Z",
-    "salesChangeId": "3b9113d36040"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-10T10:16:38.909Z",
+    "salesChangeId": "4219f009e1a3"
   },
   {
     "name": "mophie - Juice Pack External Battery Case for Samsung Galaxy S6 edge Cell Phones - Black",
@@ -1930,9 +1930,9 @@
     "objectID": "5917635",
     "updatedAt": "2026-11-21T03:03:33.759Z",
     "lastChangeId": "9aa3e1dd9431",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-12-08T07:31:01.776Z",
-    "salesChangeId": "bc31214d32b2"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-10T10:16:38.909Z",
+    "salesChangeId": "4219f009e1a3"
   },
   {
     "name": "GoPole - Evo - 14-24\" Floating Extension Pole",
@@ -2260,7 +2260,7 @@
       "lvl3": "Cameras & Camcorders > Digital Camera Accessories > Camera Batteries & Power > Camera Batteries"
     },
     "type": "Camera batteries",
-    "price": 97.37,
+    "price": 96.36,
     "price_range": "50 - 100",
     "image": "https://cdn-demo.algolia.com/bestbuy/2219025_sb.jpg",
     "url": "http://www.bestbuy.com/site/canon-lp-e6n-lithium-ion-battery-black/2219025.p?id=1219533487080&skuId=2219025&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2268,8 +2268,8 @@
     "popularity": 8268,
     "rating": 5,
     "objectID": "2219025",
-    "updatedAt": "2026-11-08T01:14:53.563Z",
-    "lastChangeId": "64bde1c42b72",
+    "updatedAt": "2026-12-10T10:16:38.909Z",
+    "lastChangeId": "4219f009e1a3",
     "on_sale": false,
     "salesUpdatedAt": "2026-12-07T03:14:41.377Z",
     "salesChangeId": "067c99cb798d"
@@ -2320,7 +2320,7 @@
       "lvl2": "Audio > Headphones > All Headphones"
     },
     "type": "Earbud headphones",
-    "price": 13.54,
+    "price": 12.99,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/6292548_sb.jpg",
     "url": "http://www.bestbuy.com/site/jvc-gumy-plus-earbud-headphones-black/6292548.p?id=1218725901752&skuId=6292548&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2328,11 +2328,11 @@
     "popularity": 4857,
     "rating": 6,
     "objectID": "6292548",
-    "updatedAt": "2026-12-07T03:14:41.377Z",
-    "lastChangeId": "067c99cb798d",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-09T06:33:39.442Z",
-    "salesChangeId": "3b9113d36040"
+    "updatedAt": "2026-12-10T10:16:38.909Z",
+    "lastChangeId": "4219f009e1a3",
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-10T10:16:38.909Z",
+    "salesChangeId": "4219f009e1a3"
   },
   {
     "name": "Apple - iPad Air 2 Wi-Fi 128GB - Silver",
@@ -2885,8 +2885,8 @@
     "objectID": "8264051",
     "updatedAt": "2026-12-05T03:30:06.799Z",
     "lastChangeId": "2678b9c0fb36",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-02T01:25:15.691Z",
-    "salesChangeId": "d0e64d813158"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-10T10:16:38.909Z",
+    "salesChangeId": "4219f009e1a3"
   }
 ]

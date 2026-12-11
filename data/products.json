@@ -111,9 +111,9 @@
     "objectID": "8672031",
     "updatedAt": "2026-12-08T07:31:01.776Z",
     "lastChangeId": "bc31214d32b2",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-10T10:16:38.909Z",
-    "salesChangeId": "4219f009e1a3"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-11T11:28:55.244Z",
+    "salesChangeId": "812f80361909"
   },
   {
     "name": "HP - 933 Ink Cartridge - Yellow",
@@ -140,9 +140,9 @@
     "objectID": "4818584",
     "updatedAt": "2026-11-28T03:48:37.828Z",
     "lastChangeId": "3be0b5783747",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-11-27T04:01:16.458Z",
-    "salesChangeId": "1c71e7d362d8"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-11T11:28:55.244Z",
+    "salesChangeId": "812f80361909"
   },
   {
     "name": "Chief - FIT Fixed TV Wall Mount for Most 40\" - 63\" Flat-Panel TVs - Black",
@@ -497,7 +497,7 @@
       "lvl2": "Audio > Headphones > All Headphones"
     },
     "type": "Earbud headphones",
-    "price": 52.99,
+    "price": 51.6,
     "price_range": "50 - 100",
     "image": "https://cdn-demo.algolia.com/bestbuy/4946038_sb.jpg",
     "url": "http://www.bestbuy.com/site/klipsch-reference-r6-earbud-headphones-black/4946038.p?id=1219120332523&skuId=4946038&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -505,8 +505,8 @@
     "popularity": 4478,
     "rating": 4,
     "objectID": "4946038",
-    "updatedAt": "2026-12-02T17:20:09.512Z",
-    "lastChangeId": "7ba0d0e00797",
+    "updatedAt": "2026-12-11T11:28:55.244Z",
+    "lastChangeId": "812f80361909",
     "on_sale": false,
     "salesUpdatedAt": "2026-10-23T00:30:29.851Z",
     "salesChangeId": "1a4bb110d76a"
@@ -849,7 +849,7 @@
       "lvl2": "Office & School Supplies > Printer Ink & Toner > Printer Ink"
     },
     "type": "Ink cartridges",
-    "price": 23.61,
+    "price": 24.65,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/7476233_sb.jpg",
     "url": "http://www.bestbuy.com/site/hp-21-ink-cartridge-black/7476233.p?id=1125465403976&skuId=7476233&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -857,8 +857,8 @@
     "popularity": 6127,
     "rating": 4,
     "objectID": "7476233",
-    "updatedAt": "2026-11-28T03:48:37.828Z",
-    "lastChangeId": "3be0b5783747",
+    "updatedAt": "2026-12-11T11:28:55.244Z",
+    "lastChangeId": "812f80361909",
     "on_sale": false,
     "salesUpdatedAt": "2026-12-04T10:58:43.967Z",
     "salesChangeId": "f843cfac54e0"
@@ -932,7 +932,7 @@
       "lvl2": "Audio > Docks, Radios & Boomboxes > Boomboxes"
     },
     "type": "Traditional speakers",
-    "price": 65.87,
+    "price": 61.59,
     "price_range": "50 - 100",
     "image": "https://cdn-demo.algolia.com/bestbuy/7880068_sb.jpg",
     "url": "http://www.bestbuy.com/site/insignia-cd-boombox-with-am-fm-radio-red-black/7880068.p?id=1218861655396&skuId=7880068&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -940,8 +940,8 @@
     "popularity": 5442,
     "rating": 2,
     "objectID": "7880068",
-    "updatedAt": "2026-12-02T17:20:09.512Z",
-    "lastChangeId": "7ba0d0e00797",
+    "updatedAt": "2026-12-11T11:28:55.244Z",
+    "lastChangeId": "812f80361909",
     "on_sale": false,
     "salesUpdatedAt": "2026-12-10T10:16:38.909Z",
     "salesChangeId": "4219f009e1a3"
@@ -1284,7 +1284,7 @@
       "lvl2": "Cell Phones > No-Contract Phones > All No-Contract Phones"
     },
     "type": "Net10",
-    "price": 123.4,
+    "price": 128.36,
     "price_range": "50 - 100",
     "image": "https://cdn-demo.algolia.com/bestbuy/8614908_sb.jpg",
     "url": "http://www.bestbuy.com/site/net10-lg-ultimate-2-no-contract-cell-phone-black/8614908.p?id=1219354100701&skuId=8614908&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1292,8 +1292,8 @@
     "popularity": 2816,
     "rating": 3,
     "objectID": "8614908",
-    "updatedAt": "2026-12-07T03:14:41.377Z",
-    "lastChangeId": "067c99cb798d",
+    "updatedAt": "2026-12-11T11:28:55.244Z",
+    "lastChangeId": "812f80361909",
     "on_sale": false,
     "salesUpdatedAt": "2026-12-06T03:07:26.501Z",
     "salesChangeId": "83acbae8b109"
@@ -1412,9 +1412,9 @@
     "objectID": "1257958",
     "updatedAt": "2026-12-07T03:14:41.377Z",
     "lastChangeId": "067c99cb798d",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-10T10:16:38.909Z",
-    "salesChangeId": "4219f009e1a3"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-11T11:28:55.244Z",
+    "salesChangeId": "812f80361909"
   },
   {
     "name": "Case Logic - Neoprene Laptop Sleeve - Black",
@@ -1441,9 +1441,9 @@
     "objectID": "1464143",
     "updatedAt": "2026-12-06T03:07:26.501Z",
     "lastChangeId": "83acbae8b109",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-12-01T10:35:58.738Z",
-    "salesChangeId": "75c027e422e7"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-11T11:28:55.244Z",
+    "salesChangeId": "812f80361909"
   },
   {
     "name": "Amana - 3.5 Cu. Ft. 9-Cycle High-Efficiency Top-Loading Washer - White",
@@ -1487,7 +1487,7 @@
       "lvl1": "Computers & Tablets > iPad & Tablet Accessories"
     },
     "type": "Ipad cases",
-    "price": 56.42,
+    "price": 51.39,
     "price_range": "50 - 100",
     "image": "https://cdn-demo.algolia.com/bestbuy/8529018_sb.jpg",
     "url": "http://www.bestbuy.com/site/kate-spade-new-york-snap-on-case-for-apple-ipad-mini-ipad-mini-2-and-ipad-mini-3-multi/8529018.p?id=1219343154291&skuId=8529018&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1495,8 +1495,8 @@
     "popularity": 4744,
     "rating": 6,
     "objectID": "8529018",
-    "updatedAt": "2026-11-13T02:30:13.224Z",
-    "lastChangeId": "dc4c64a9af72",
+    "updatedAt": "2026-12-11T11:28:55.244Z",
+    "lastChangeId": "812f80361909",
     "on_sale": false,
     "salesUpdatedAt": "2026-12-05T03:30:06.799Z",
     "salesChangeId": "2678b9c0fb36"
@@ -1607,7 +1607,7 @@
       "lvl2": "Cell Phones > Cell Phone Accessories > Cell Phone Cases & Clips"
     },
     "type": "Slim cases",
-    "price": 13.84,
+    "price": 14.92,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/5344025_sb.jpg",
     "url": "http://www.bestbuy.com/site/insignia-frosted-case-for-samsung-galaxy-s-5-cell-phones-clear-pink/5344025.p?id=1219122440390&skuId=5344025&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1615,8 +1615,8 @@
     "popularity": 5386,
     "rating": 6,
     "objectID": "5344025",
-    "updatedAt": "2026-12-10T10:16:38.909Z",
-    "lastChangeId": "4219f009e1a3",
+    "updatedAt": "2026-12-11T11:28:55.244Z",
+    "lastChangeId": "812f80361909",
     "on_sale": false,
     "salesUpdatedAt": "2026-12-08T07:31:01.776Z",
     "salesChangeId": "bc31214d32b2"
@@ -1787,9 +1787,9 @@
     "objectID": "6608007",
     "updatedAt": "2026-12-05T03:30:06.799Z",
     "lastChangeId": "2678b9c0fb36",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-12-10T10:16:38.909Z",
-    "salesChangeId": "4219f009e1a3"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-11T11:28:55.244Z",
+    "salesChangeId": "812f80361909"
   },
   {
     "name": "mophie - Juice Pack External Battery Case for Samsung Galaxy S6 edge Cell Phones - Black",
@@ -1835,7 +1835,7 @@
       "lvl3": "Cell Phones > Cell Phone Accessories > iPhone Accessories > iPhone Cases & Clips"
     },
     "type": "So iphone accy",
-    "price": 36.12,
+    "price": 39.18,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/2390284_sb.jpg",
     "url": "http://www.bestbuy.com/site/speck-candyshell-flip-case-for-apple-iphone-5-and-5s-raspberry-pink-port-red-peacock-blue/2390284.p?id=1219072223246&skuId=2390284",
@@ -1843,8 +1843,8 @@
     "popularity": 150,
     "rating": 5,
     "objectID": "2390284",
-    "updatedAt": "2026-10-26T00:02:56.299Z",
-    "lastChangeId": "53dffe43032d",
+    "updatedAt": "2026-12-11T11:28:55.244Z",
+    "lastChangeId": "812f80361909",
     "on_sale": false,
     "salesUpdatedAt": "2026-12-02T17:20:09.512Z",
     "salesChangeId": "7ba0d0e00797"
@@ -1930,9 +1930,9 @@
     "objectID": "5917635",
     "updatedAt": "2026-11-21T03:03:33.759Z",
     "lastChangeId": "9aa3e1dd9431",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-10T10:16:38.909Z",
-    "salesChangeId": "4219f009e1a3"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-11T11:28:55.244Z",
+    "salesChangeId": "812f80361909"
   },
   {
     "name": "GoPole - Evo - 14-24\" Floating Extension Pole",
@@ -1951,7 +1951,7 @@
       "lvl3": "Cameras & Camcorders > Digital Camera Accessories > Tripods & Monopods > Monopods"
     },
     "type": "Action cam accy",
-    "price": 44.74,
+    "price": 43.14,
     "price_range": "50 - 100",
     "image": "https://cdn-demo.algolia.com/bestbuy/3285793_sb.jpg",
     "url": "http://www.bestbuy.com/site/gopole-evo-14-24-floating-extension-pole/3285793.p?id=1219090180132&skuId=3285793&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -1959,8 +1959,8 @@
     "popularity": 6514,
     "rating": 2,
     "objectID": "3285793",
-    "updatedAt": "2026-12-05T03:30:06.799Z",
-    "lastChangeId": "2678b9c0fb36",
+    "updatedAt": "2026-12-11T11:28:55.244Z",
+    "lastChangeId": "812f80361909",
     "on_sale": false,
     "salesUpdatedAt": "2026-10-30T01:48:17.286Z",
     "salesChangeId": "3f09f17fc305"
@@ -2175,7 +2175,7 @@
       "lvl2": "Office & School Supplies > Printer Ink & Toner > Printer Ink"
     },
     "type": "Ink cartridges",
-    "price": 24.18,
+    "price": 23.3,
     "price_range": "1 - 50",
     "image": "https://cdn-demo.algolia.com/bestbuy/7064405_sb.jpg",
     "url": "http://www.bestbuy.com/site/canon-251-ink-cartridge-magenta/7064405.p?id=1218828128953&skuId=7064405&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2183,8 +2183,8 @@
     "popularity": 8357,
     "rating": 2,
     "objectID": "7064405",
-    "updatedAt": "2026-12-06T03:07:26.501Z",
-    "lastChangeId": "83acbae8b109",
+    "updatedAt": "2026-12-11T11:28:55.244Z",
+    "lastChangeId": "812f80361909",
     "on_sale": false,
     "salesUpdatedAt": "2026-10-28T01:06:30.107Z",
     "salesChangeId": "0b8a205ef82d"
@@ -2212,9 +2212,9 @@
     "objectID": "7960986",
     "updatedAt": "2026-12-08T07:31:01.776Z",
     "lastChangeId": "bc31214d32b2",
-    "on_sale": false,
-    "salesUpdatedAt": "2026-10-22T00:33:24.255Z",
-    "salesChangeId": "6e5dc16e984f"
+    "on_sale": true,
+    "salesUpdatedAt": "2026-12-11T11:28:55.244Z",
+    "salesChangeId": "812f80361909"
   },
   {
     "name": "Insignia™ - Hard Shell Case for Most Portable Hard Drives - Black",
@@ -2260,7 +2260,7 @@
       "lvl3": "Cameras & Camcorders > Digital Camera Accessories > Camera Batteries & Power > Camera Batteries"
     },
     "type": "Camera batteries",
-    "price": 96.36,
+    "price": 93.23,
     "price_range": "50 - 100",
     "image": "https://cdn-demo.algolia.com/bestbuy/2219025_sb.jpg",
     "url": "http://www.bestbuy.com/site/canon-lp-e6n-lithium-ion-battery-black/2219025.p?id=1219533487080&skuId=2219025&cmp=RMX&ky=1uWSHMdQqBeVJB9cXgEke60s5EjfS6M1W",
@@ -2268,8 +2268,8 @@
     "popularity": 8268,
     "rating": 5,
     "objectID": "2219025",
-    "updatedAt": "2026-12-10T10:16:38.909Z",
-    "lastChangeId": "4219f009e1a3",
+    "updatedAt": "2026-12-11T11:28:55.244Z",
+    "lastChangeId": "812f80361909",
     "on_sale": false,
     "salesUpdatedAt": "2026-12-07T03:14:41.377Z",
     "salesChangeId": "067c99cb798d"
@@ -2885,8 +2885,8 @@
     "objectID": "8264051",
     "updatedAt": "2026-12-05T03:30:06.799Z",
     "lastChangeId": "2678b9c0fb36",
-    "on_sale": true,
-    "salesUpdatedAt": "2026-12-10T10:16:38.909Z",
-    "salesChangeId": "4219f009e1a3"
+    "on_sale": false,
+    "salesUpdatedAt": "2026-12-11T11:28:55.244Z",
+    "salesChangeId": "812f80361909"
   }
 ]
